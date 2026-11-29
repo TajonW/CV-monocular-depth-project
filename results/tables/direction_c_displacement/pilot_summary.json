@@ -1,0 +1,229 @@
+{
+  "methods": [
+    {
+      "method": "baseline",
+      "images": 26,
+      "absrel": 0.13619717241470625,
+      "rmse": 0.5126765965764009,
+      "delta1": 0.8457291827890419,
+      "boundary_absrel": 0.1788937033089364,
+      "nonboundary_absrel": 0.13258444554222318,
+      "common_boundary_absrel": 0.20636937199583058,
+      "changed_fraction": 0.0,
+      "texture_pairs": 2527912,
+      "texture_jumps": 0,
+      "common_texture_pairs": 32450,
+      "common_texture_jumps": 0
+    },
+    {
+      "method": "local_rgb",
+      "images": 26,
+      "absrel": 0.13596459968177352,
+      "rmse": 0.5104019507092465,
+      "delta1": 0.8456846850332765,
+      "boundary_absrel": 0.17720823159261398,
+      "nonboundary_absrel": 0.1324888494224098,
+      "common_boundary_absrel": 0.20041950753482413,
+      "changed_fraction": 0.1504257919310736,
+      "texture_pairs": 2527912,
+      "texture_jumps": 1291,
+      "common_texture_pairs": 32450,
+      "common_texture_jumps": 450
+    },
+    {
+      "method": "same_region_rgb",
+      "images": 26,
+      "absrel": 0.136158291551934,
+      "rmse": 0.5123091559768415,
+      "delta1": 0.8457494969818913,
+      "boundary_absrel": 0.1783524842160597,
+      "nonboundary_absrel": 0.13258344374233214,
+      "common_boundary_absrel": 0.20186034886500742,
+      "changed_fraction": 0.012502902027549915,
+      "texture_pairs": 2527912,
+      "texture_jumps": 437,
+      "common_texture_pairs": 32450,
+      "common_texture_jumps": 437
+    },
+    {
+      "method": "displacement",
+      "images": 26,
+      "absrel": 0.13617350909360917,
+      "rmse": 0.5125490776308569,
+      "delta1": 0.8458633209513492,
+      "boundary_absrel": 0.17716679539315996,
+      "nonboundary_absrel": 0.13265122658081846,
+      "common_boundary_absrel": 0.19278583717991363,
+      "changed_fraction": 0.012502902027549915,
+      "texture_pairs": 2527912,
+      "texture_jumps": 1491,
+      "common_texture_pairs": 32450,
+      "common_texture_jumps": 1491
+    }
+  ],
+  "geometry": [
+    {
+      "method": "baseline",
+      "region": "all",
+      "reference_edges": 5143,
+      "measurable_edges": 3148,
+      "coverage": 0.6120941084969862,
+      "common_edges": 3046,
+      "midpoint_mae_px": 1.2547096335482373,
+      "width_mae_px": 1.620980024279064,
+      "width_mean_px": 3.5546711769764627,
+      "gt_width_mean_px": 2.8002319379183156
+    },
+    {
+      "method": "baseline",
+      "region": "same_region",
+      "reference_edges": 951,
+      "measurable_edges": 909,
+      "coverage": 0.9558359621451105,
+      "common_edges": 891,
+      "midpoint_mae_px": 1.1119436375582779,
+      "width_mae_px": 1.3714843850612106,
+      "width_mean_px": 3.133934929849858,
+      "gt_width_mean_px": 2.5416473524872836
+    },
+    {
+      "method": "local_rgb",
+      "region": "all",
+      "reference_edges": 5143,
+      "measurable_edges": 3116,
+      "coverage": 0.6058720591094692,
+      "common_edges": 3046,
+      "midpoint_mae_px": 1.1225849524932754,
+      "width_mae_px": 2.067169589680899,
+      "width_mean_px": 4.437379273668529,
+      "gt_width_mean_px": 2.8002319379183156
+    },
+    {
+      "method": "local_rgb",
+      "region": "same_region",
+      "reference_edges": 951,
+      "measurable_edges": 901,
+      "coverage": 0.9474237644584648,
+      "common_edges": 891,
+      "midpoint_mae_px": 0.9531911333624898,
+      "width_mae_px": 1.8693805698861445,
+      "width_mean_px": 4.020633846153448,
+      "gt_width_mean_px": 2.5416473524872836
+    },
+    {
+      "method": "same_region_rgb",
+      "region": "all",
+      "reference_edges": 5143,
+      "measurable_edges": 3142,
+      "coverage": 0.6109274742368268,
+      "common_edges": 3046,
+      "midpoint_mae_px": 1.2195599770124281,
+      "width_mae_px": 1.68393731678855,
+      "width_mean_px": 3.7097569499764096,
+      "gt_width_mean_px": 2.8002319379183156
+    },
+    {
+      "method": "same_region_rgb",
+      "region": "same_region",
+      "reference_edges": 951,
+      "measurable_edges": 908,
+      "coverage": 0.9547844374342797,
+      "common_edges": 891,
+      "midpoint_mae_px": 1.0075814644133203,
+      "width_mae_px": 1.560872639202242,
+      "width_mean_px": 3.5572855172869065,
+      "gt_width_mean_px": 2.5416473524872836
+    },
+    {
+      "method": "displacement",
+      "region": "all",
+      "reference_edges": 5143,
+      "measurable_edges": 3139,
+      "coverage": 0.610344157106747,
+      "common_edges": 3046,
+      "midpoint_mae_px": 1.152952974097345,
+      "width_mae_px": 1.6015387787407194,
+      "width_mean_px": 3.504600127355409,
+      "gt_width_mean_px": 2.8002319379183156
+    },
+    {
+      "method": "displacement",
+      "region": "same_region",
+      "reference_edges": 951,
+      "measurable_edges": 903,
+      "coverage": 0.9495268138801262,
+      "common_edges": 891,
+      "midpoint_mae_px": 0.8205488749867823,
+      "width_mae_px": 1.32517500785331,
+      "width_mean_px": 3.030593950874209,
+      "gt_width_mean_px": 2.5416473524872836
+    }
+  ],
+  "support": {
+    "images": 26,
+    "fallback_images": 0,
+    "common_boundary_images": 26,
+    "max_effective_shift_px": 2.9954276084899902,
+    "depth_anchor_count": 192490,
+    "matched_anchor_count": 53147,
+    "coherent_anchor_count": 46763,
+    "eligible_anchor_count": 19071,
+    "retained_anchor_count": 16454,
+    "rejected_pixels": 14467,
+    "valid_pixels": 6202560,
+    "gate_pixels": 77550,
+    "truth_boundary_pixels": 444124,
+    "covered_boundary_pixels": 49639,
+    "boundary_coverage": 0.11176833496951302
+  },
+  "paired": {
+    "baseline": {
+      "boundary_absrel": {
+        "images": 26,
+        "delta": -0.0017269079157764247,
+        "improved": 17,
+        "tied": 0,
+        "worsened": 9
+      },
+      "common_boundary_absrel": {
+        "images": 26,
+        "delta": -0.013583534815916919,
+        "improved": 17,
+        "tied": 0,
+        "worsened": 9
+      }
+    },
+    "local_rgb": {
+      "boundary_absrel": {
+        "images": 26,
+        "delta": -4.1436199454052566e-05,
+        "improved": 14,
+        "tied": 0,
+        "worsened": 12
+      },
+      "common_boundary_absrel": {
+        "images": 26,
+        "delta": -0.0076336703549105545,
+        "improved": 16,
+        "tied": 0,
+        "worsened": 10
+      }
+    },
+    "same_region_rgb": {
+      "boundary_absrel": {
+        "images": 26,
+        "delta": -0.001185688822899778,
+        "improved": 17,
+        "tied": 0,
+        "worsened": 9
+      },
+      "common_boundary_absrel": {
+        "images": 26,
+        "delta": -0.009074511685093758,
+        "improved": 17,
+        "tied": 0,
+        "worsened": 9
+      }
+    }
+  }
+}

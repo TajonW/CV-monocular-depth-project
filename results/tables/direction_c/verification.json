@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "test_images": 654,
+  "csv_rows": 2616,
+  "binary_depth_maps_recomputed_per_method": 654,
+  "recomputed_methods": [
+    "baseline",
+    "local_rgb"
+  ],
+  "metric_columns_verified": [
+    "absrel",
+    "rmse",
+    "delta1",
+    "boundary_absrel",
+    "nonboundary_absrel"
+  ],
+  "same_evaluation_mask_across_all_methods": true,
+  "disjoint_development_test_splits": true,
+  "exact_original_values_outside_candidate_band_pixels": 176210332,
+  "original_prediction_hashes_verified": true,
+  "frozen_configuration_and_code_hashes_verified": true
+}

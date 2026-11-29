@@ -1,0 +1,159 @@
+{
+  "identity": {
+    "configs/direction_c_seg.yaml": "c786cfd1a3f907cf9b7b76db845e2f8e669de129eda8da7ec9516df7fe156509",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950",
+    "src/improvement/run_direction_c_seg.py": "93071e123f2f9989662b2f1df7b3aa1a596279a72e236ae8d85b8c8c9b746af5",
+    "src/improvement/seg_refinement.py": "bc2d853fc567dbd71755c933eae23047512a6e6fc539d4ca60a21752894db931",
+    "src/improvement/run_direction_c.py": "cf8ab330ca77d243745149b8e36c0a81e56c9140d9bd38d67b26e9cbd7b65560",
+    "src/improvement/edge_refinement.py": "2bcb4936effdb9282bc71e781ab55edf4ea7d75afa8de012d5393d0e3132b390",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "data/nyu/splits.mat": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee",
+    "outputs/improvement/oneformer_ade20k/model.json": "7e74450461a6eb5e60ca98adf6700e5903ea97b9e8f6bc03b1999968a366cc02",
+    "outputs/improvement/direction_c_nyu_v1/frozen_config.json": "8e66ed0a9454c7a1a66e02de19d4b7567a58f5e782f867294064c3d93de740bb",
+    "outputs/improvement/direction_c_nyu_v1/development_split.json": "04c20f92487f3ff9a5c21bbd8c3958be4fe023715a7be8acaf98a87246bb5bc2",
+    "configs/direction_c_hybrid.yaml": "8cb03b772f7965e3adcfe597f8c1575e9b24d063279c2600c2c523e9048adda5",
+    "src/improvement/run_direction_c_hybrid.py": "83d7b9ca4e8220b5cd7d15c9d4c3053050d649d4deb026f8e1fd70163a50dc42",
+    "src/improvement/hybrid_refinement.py": "7e76fc35bab795c4e00d0e371a77722e0fedae854f8fb7edc5e8af76d3851bdf",
+    "outputs/improvement/direction_c_seg_v1/frozen_config.json": "6aa837d2a482c41b69633e6b4b800a49f3f05d8526fe6d26ee6192ff009bd892"
+  },
+  "settings": {
+    "segmentation_config": "configs/direction_c_seg.yaml",
+    "output_dir": "outputs/improvement/direction_c_hybrid_v1",
+    "betas": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "pilot_beta": 0.5,
+    "contour_band_px": 3,
+    "min_relative_depth_jump": 0.05,
+    "max_absrel_increase_from_rgb": 0.001
+  },
+  "beta": 0.25,
+  "tuning_choice": {
+    "beta": 0.25,
+    "absrel": 0.11996249824196435,
+    "boundary_absrel": 0.17230781568070563,
+    "delta_absrel_vs_rgb": -4.380735679362924e-06,
+    "delta_boundary_vs_rgb": -4.434232819056083e-05,
+    "within_budget": true,
+    "selected": true
+  },
+  "validation": [
+    {
+      "method": "baseline",
+      "images": 195,
+      "absrel": 0.11126333393780977,
+      "rmse": 0.4025797932627869,
+      "delta1": 0.9089948881322121,
+      "boundary_absrel": 0.1677064311565294,
+      "nonboundary_absrel": 0.10666986913038742,
+      "gate_absrel": 0.14068881127974184,
+      "gate_boundary_absrel": 0.16278571175194226,
+      "changed_vs_original_fraction": 0.0,
+      "changed_vs_rgb_fraction": 0.1482371794871795,
+      "gate_fraction": 0.043376863746582055,
+      "offline_cpu_ms": 0.0,
+      "oneformer_ms": 0.0,
+      "added_pipeline_ms": 0.0,
+      "gate_images": 195,
+      "gate_pixels": 2017857,
+      "gate_boundary_images": 195,
+      "gate_boundary_pixels": 972800
+    },
+    {
+      "method": "local_rgb",
+      "images": 195,
+      "absrel": 0.11114146562847485,
+      "rmse": 0.40023980436394996,
+      "delta1": 0.9090849154757605,
+      "boundary_absrel": 0.16638966126595275,
+      "nonboundary_absrel": 0.1066425981781602,
+      "gate_absrel": 0.13894054610215748,
+      "gate_boundary_absrel": 0.1598297604697718,
+      "changed_vs_original_fraction": 0.1482371794871795,
+      "changed_vs_rgb_fraction": 0.0,
+      "gate_fraction": 0.043376863746582055,
+      "offline_cpu_ms": 15.878033845869,
+      "oneformer_ms": 0.0,
+      "added_pipeline_ms": 15.878033845869,
+      "gate_images": 195,
+      "gate_pixels": 2017857,
+      "gate_boundary_images": 195,
+      "gate_boundary_pixels": 972800
+    },
+    {
+      "method": "instance",
+      "images": 195,
+      "absrel": 0.1112049201277329,
+      "rmse": 0.4019136683239683,
+      "delta1": 0.909017674422604,
+      "boundary_absrel": 0.16701756473180032,
+      "nonboundary_absrel": 0.10666023916742397,
+      "gate_absrel": 0.13920758426987218,
+      "gate_boundary_absrel": 0.16039938790794364,
+      "changed_vs_original_fraction": 0.05506569330512993,
+      "changed_vs_rgb_fraction": 0.14823717948717946,
+      "gate_fraction": 0.043376863746582055,
+      "offline_cpu_ms": 15.058168204678879,
+      "oneformer_ms": 108.38268615356915,
+      "added_pipeline_ms": 123.44085435824803,
+      "gate_images": 195,
+      "gate_pixels": 2017857,
+      "gate_boundary_images": 195,
+      "gate_boundary_pixels": 972800
+    },
+    {
+      "method": "hybrid",
+      "images": 195,
+      "absrel": 0.11113584640507132,
+      "rmse": 0.40024425276297726,
+      "delta1": 0.9090976199074791,
+      "boundary_absrel": 0.16632761894204584,
+      "nonboundary_absrel": 0.10664093610384974,
+      "gate_absrel": 0.13879358228604596,
+      "gate_boundary_absrel": 0.15962494887303713,
+      "changed_vs_original_fraction": 0.14823713649417872,
+      "changed_vs_rgb_fraction": 0.043372585943008475,
+      "gate_fraction": 0.043376863746582055,
+      "offline_cpu_ms": 32.95931640922134,
+      "oneformer_ms": 108.38268615356915,
+      "added_pipeline_ms": 141.3420025627905,
+      "gate_images": 195,
+      "gate_pixels": 2017857,
+      "gate_boundary_images": 195,
+      "gate_boundary_pixels": 972800
+    }
+  ],
+  "validation_deltas_vs_rgb": {
+    "absrel": {
+      "images": 195,
+      "mean_delta": -5.619223403532278e-06,
+      "improved": 110,
+      "tied": 0,
+      "worsened": 85
+    },
+    "boundary_absrel": {
+      "images": 195,
+      "mean_delta": -6.204232390690985e-05,
+      "improved": 107,
+      "tied": 0,
+      "worsened": 88
+    },
+    "gate_absrel": {
+      "images": 195,
+      "mean_delta": -0.00014696381611151003,
+      "improved": 110,
+      "tied": 0,
+      "worsened": 85
+    },
+    "gate_boundary_absrel": {
+      "images": 195,
+      "mean_delta": -0.00020481159673462997,
+      "improved": 107,
+      "tied": 0,
+      "worsened": 88
+    }
+  }
+}

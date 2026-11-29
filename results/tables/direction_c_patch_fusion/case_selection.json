@@ -1,0 +1,78 @@
+[
+  {
+    "matlab_index": 125,
+    "split": "Official test",
+    "description": "Door frame",
+    "attempted_boxes_y0_x0_y1_x1": [
+      [
+        120,
+        320,
+        360,
+        640
+      ]
+    ],
+    "accepted_patches_one_based": [
+      1
+    ],
+    "boundary_absrel": {
+      "baseline": 0.21937517144471183,
+      "local_rgb": 0.19395548343138683,
+      "same_region_rgb": 0.20897520254944443,
+      "patch_unaligned": 0.21688216290121876,
+      "patch_aligned": 0.22228612185909719
+    },
+    "truth_boundary_pixels": 12046,
+    "covered_truth_boundary_pixels": 5912,
+    "figure": "nyu_0125_crop_fusion.png"
+  },
+  {
+    "matlab_index": 88,
+    "split": "Official test",
+    "description": "Shelves",
+    "attempted_boxes_y0_x0_y1_x1": [
+      [
+        120,
+        320,
+        360,
+        640
+      ]
+    ],
+    "accepted_patches_one_based": [],
+    "boundary_absrel": {
+      "baseline": 0.7741946062303345,
+      "local_rgb": 0.7913670118917397,
+      "same_region_rgb": 0.7741946062303345,
+      "patch_unaligned": 0.7741946062303345,
+      "patch_aligned": 0.7741946062303345
+    },
+    "truth_boundary_pixels": 31129,
+    "covered_truth_boundary_pixels": 0,
+    "figure": "nyu_0088_crop_fusion.png"
+  },
+  {
+    "matlab_index": 915,
+    "split": "Development illustration",
+    "description": "Thin chair structure",
+    "attempted_boxes_y0_x0_y1_x1": [
+      [
+        120,
+        160,
+        360,
+        480
+      ]
+    ],
+    "accepted_patches_one_based": [
+      1
+    ],
+    "boundary_absrel": {
+      "baseline": 0.11030775231275353,
+      "local_rgb": 0.10937048292344906,
+      "same_region_rgb": 0.10957761285977818,
+      "patch_unaligned": 0.10512723492949341,
+      "patch_aligned": 0.11227873226470582
+    },
+    "truth_boundary_pixels": 20223,
+    "covered_truth_boundary_pixels": 11470,
+    "figure": "nyu_0915_crop_fusion.png"
+  }
+]

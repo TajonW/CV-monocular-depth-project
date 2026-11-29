@@ -1,0 +1,56 @@
+{
+  "development_matlab_indices": [
+    915,
+    830
+  ],
+  "test_cases": [
+    {
+      "label": "largest_improvement",
+      "matlab_index": 125,
+      "roi_xyxy_exclusive": [
+        460,
+        271,
+        640,
+        411
+      ],
+      "boundary_absrel_delta": -0.025419688013325004
+    },
+    {
+      "label": "median_change",
+      "matlab_index": 1119,
+      "roi_xyxy_exclusive": [
+        0,
+        258,
+        180,
+        398
+      ],
+      "boundary_absrel_delta": -0.0007966173783091612
+    },
+    {
+      "label": "largest_regression",
+      "matlab_index": 88,
+      "roi_xyxy_exclusive": [
+        185,
+        147,
+        365,
+        287
+      ],
+      "boundary_absrel_delta": 0.01717240566140521
+    }
+  ],
+  "test_roi_rule": "61x61 box sum of absolute change in relative error on GT boundary band",
+  "note": "Test cases selected after freezing/evaluation to show range of outcomes.",
+  "application": {
+    "matlab_index": 915,
+    "focus_pixel_xy": [
+      292,
+      329
+    ],
+    "focus_m": 2.145709753036499,
+    "delay_m": 0.12,
+    "ramp_m": 0.75,
+    "gaussian_sigma_px": 6,
+    "nonidentical_pixel_fraction": 0.04270182291666667,
+    "mean_absolute_rgb_difference": 0.05022677951388889
+  }
+}

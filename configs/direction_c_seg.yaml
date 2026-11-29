@@ -1,0 +1,15 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+depth_dev_cache: outputs/improvement/direction_c_dev795_v1
+segmentation_cache: outputs/improvement/oneformer_ade20k
+checkpoint: checkpoints/oneformer_ade20k_swin_tiny
+model_revision: 05f2812b1eccf9909b3897777450f8d68148cafc
+score_threshold: 0.5
+mask_threshold: 0.5
+overlap_threshold: 0.8
+contour_band_px: 3
+interior_distance_px: 2
+min_samples: 8
+radii: [5, 9]
+alphas: [0.25, 0.5]
+ablation: {radius: 5, alpha: 0.5}
+output_dir: outputs/improvement/direction_c_seg_v1

@@ -1,0 +1,157 @@
+{
+  "identity": {
+    "configs/direction_c.yaml": "cba3e0c48e43dc478bbe2ee5cb290810cbd4baa63764436facbf990442ecc7a5",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950",
+    "src/improvement/run_direction_c.py": "cf8ab330ca77d243745149b8e36c0a81e56c9140d9bd38d67b26e9cbd7b65560",
+    "src/improvement/edge_refinement.py": "2bcb4936effdb9282bc71e781ab55edf4ea7d75afa8de012d5393d0e3132b390",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a",
+    "configs/direction_c_uncertainty.yaml": "0ea815c4de079c0e9c3542d354bd26809509f07e71deb14658b81eb7495e0002",
+    "outputs/improvement/direction_c_nyu_v1/frozen_config.json": "8e66ed0a9454c7a1a66e02de19d4b7567a58f5e782f867294064c3d93de740bb",
+    "outputs/improvement/direction_c_nyu_v1/development_split.json": "04c20f92487f3ff9a5c21bbd8c3958be4fe023715a7be8acaf98a87246bb5bc2",
+    "src/improvement/run_direction_c_rgb_agreement.py": "e5500defb4bc9bdd74a50338943940567ef7d03731bfba587503e0f1692b7bdb",
+    "src/improvement/rgb_edge_agreement.py": "f40e90c47aa1078ae46dc6ec745b8efaffe49dee3a784fd7618487aade32e06b",
+    "outputs/improvement/direction_c_dev795_v1/manifest.json": "c7ed57b93637e7da23f3a164e005feeb70a930d6089a894332c48f1a3b8971c7",
+    "outputs/metric/nyu_test654/manifest.json": "94c4d14c7e4bb406041bd4b748a784043071f45e669402c297ba0cdc834cc4f3",
+    "outputs/metric/nyu_test654/prediction_sha256.json": "c79543fcd1c6d17350bc14a912b2cf41b2b89c809242f5e15c41ef3c5183637e",
+    "outputs/improvement/direction_c_nyu_v1/test_metrics.csv": "1cd9091f5106f08318a970b41b89c9690262a4045fd66e1431ebc7220b276510",
+    "src/improvement/run_direction_c_uncertainty.py": "f7ef869a640e42090d10902026f75ef250e9fe4aabe07dcbdf7b324cc1de9641",
+    "src/improvement/cache_direction_c_uncertainty.py": "fe7aed374fe040eb1c496c1008f2cd5a1b1a94e6e4cfd3fda89499c7bbc83a11",
+    "src/improvement/uncertainty_refinement.py": "b4a1e54a78563dd68cf003b250cade5441e395e210e03c4f2b8f2bece023b0d8",
+    "src/improvement/run_direction_c_depth_sharpen.py": "c683cdea82b5d1001bc22d1cf1ebc3b94f0f2e6a3203cd686a3c042989fa3600",
+    "src/improvement/depth_sharpening.py": "7ee5a83d13c52931df29f24ccca053b6c8a27eb7833175eb3c1ca46c8ae6d258",
+    "src/metric/engine.py": "7c8f32197bce147148ee6bb1d28ab30913bce903d063af3e79367687ea1f4e83",
+    "outputs/improvement/direction_c_uncertainty_cache_v1/development_manifest.json": "6d59ad661ccb37a5d2668368c3604a5b7c8ffb4944f1bbb53f8ee0e71bcc716c"
+  },
+  "config": {
+    "rgb_run": "outputs/improvement/direction_c_nyu_v1",
+    "development_cache": "outputs/improvement/direction_c_dev795_v1",
+    "confidence_cache": "outputs/improvement/direction_c_uncertainty_cache_v1",
+    "output_dir": "outputs/improvement/direction_c_uncertainty_v1",
+    "fractions": [
+      0.25,
+      0.5,
+      0.75
+    ],
+    "ramp_fraction": 0.1,
+    "max_absrel_increase_from_rgb": 0.001,
+    "texture_gradient_percentile": 75,
+    "flat_truth_relative_range": 0.02,
+    "depth_jump_ratio": 1.1
+  },
+  "selected": {
+    "top_fraction": 0.75,
+    "absrel": 0.12002180152224184,
+    "boundary_absrel": 0.1728014053248088,
+    "delta_absrel_vs_rgb": 5.49225445981294e-05,
+    "delta_boundary_vs_rgb": 0.00044924731591261535,
+    "within_budget": true,
+    "selected": true
+  },
+  "selection_reference": {
+    "absrel": 0.11996687897764371,
+    "boundary_absrel": 0.1723521580088962
+  },
+  "validation": [
+    {
+      "method": "baseline",
+      "images": 195,
+      "absrel": 0.11126333393780977,
+      "rmse": 0.4025797932627869,
+      "delta1": 0.9089948881322121,
+      "boundary_absrel": 0.1677064311565294,
+      "nonboundary_absrel": 0.10666986913038742,
+      "changed_fraction": 0.0,
+      "total_abs_update": 0.0,
+      "cpu_ms_including_matched_control": 0.0,
+      "texture_pairs": 20136951,
+      "new_texture_jumps": 0,
+      "reference_edges": 38627,
+      "measurable_edges": 25769,
+      "profile_coverage": 0.6671240324125611,
+      "common_edges": 24990,
+      "midpoint_mae_px": 1.3054645976025077,
+      "width_mae_px": 1.6148372651160168
+    },
+    {
+      "method": "local_rgb",
+      "images": 195,
+      "absrel": 0.11114146562847485,
+      "rmse": 0.40023980436394996,
+      "delta1": 0.9090849154757605,
+      "boundary_absrel": 0.16638966126595275,
+      "nonboundary_absrel": 0.1066425981781602,
+      "changed_fraction": 0.1482371794871795,
+      "total_abs_update": 1305.7111030431895,
+      "cpu_ms_including_matched_control": 15.539246666072032,
+      "texture_pairs": 20136951,
+      "new_texture_jumps": 4032,
+      "reference_edges": 38627,
+      "measurable_edges": 25450,
+      "profile_coverage": 0.6588655603593342,
+      "common_edges": 24990,
+      "midpoint_mae_px": 1.1728067137005944,
+      "width_mae_px": 2.1455365321179682
+    },
+    {
+      "method": "uncertainty_gate",
+      "images": 195,
+      "absrel": 0.11119964521816267,
+      "rmse": 0.40063856449701174,
+      "delta1": 0.9090287236237942,
+      "boundary_absrel": 0.16687870746462488,
+      "nonboundary_absrel": 0.10666203606167787,
+      "changed_fraction": 0.1089913197131507,
+      "total_abs_update": 1033.28246290103,
+      "cpu_ms_including_matched_control": 17.972650254766148,
+      "texture_pairs": 20136951,
+      "new_texture_jumps": 4670,
+      "reference_edges": 38627,
+      "measurable_edges": 25532,
+      "profile_coverage": 0.6609884277836746,
+      "common_edges": 24990,
+      "midpoint_mae_px": 1.1944612126484935,
+      "width_mae_px": 2.003569301628933
+    },
+    {
+      "method": "matched_strength",
+      "images": 195,
+      "absrel": 0.11115028548242925,
+      "rmse": 0.4005846828639342,
+      "delta1": 0.909098028340986,
+      "boundary_absrel": 0.16648885446163542,
+      "nonboundary_absrel": 0.10664455431042363,
+      "changed_fraction": 0.1482371794871795,
+      "total_abs_update": 1033.2824631175934,
+      "cpu_ms_including_matched_control": 17.972650254766148,
+      "texture_pairs": 20136951,
+      "new_texture_jumps": 2806,
+      "reference_edges": 38627,
+      "measurable_edges": 25604,
+      "profile_coverage": 0.6628524089367541,
+      "common_edges": 24990,
+      "midpoint_mae_px": 1.2026090094910238,
+      "width_mae_px": 1.9931174986466926
+    }
+  ],
+  "validation_pairs": {
+    "baseline": {
+      "mean_delta": -0.0008277236919045151,
+      "improved": 129,
+      "tied": 0,
+      "worsened": 66
+    },
+    "local_rgb": {
+      "mean_delta": 0.0004890461986721353,
+      "improved": 41,
+      "tied": 0,
+      "worsened": 154
+    },
+    "matched_strength": {
+      "mean_delta": 0.0003898530029894625,
+      "improved": 53,
+      "tied": 0,
+      "worsened": 142
+    }
+  }
+}

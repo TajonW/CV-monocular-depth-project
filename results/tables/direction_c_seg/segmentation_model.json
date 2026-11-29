@@ -1,0 +1,30 @@
+{
+  "model": {
+    "repo": "shi-labs/oneformer_ade20k_swin_tiny",
+    "revision": "05f2812b1eccf9909b3897777450f8d68148cafc",
+    "class_repo": "shi-labs/oneformer_demo",
+    "class_revision": "4d683bd5bf84e9c8b5537dce306230bde409fe89",
+    "class_file": "ade20k_panoptic.json",
+    "sha256": {
+      "config.json": "091cbc7c980128ae63b2a15d882923f326f85926ef163adad00c24bd90228896",
+      "preprocessor_config.json": "2c3c403d8414263e732996bb2ffeab80dd5ced0068ab11bfe5adf476ef75823c",
+      "pytorch_model.bin": "909b07dbf4129c2bbb8df4498e35dcd46f305e3ec45329d3ff6d4f0360de27f3",
+      "merges.txt": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+      "special_tokens_map.json": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+      "tokenizer_config.json": "64dd88e64d791e3be4d38be62d7e77e0a24df9e79205ac740af505aa2e94c367",
+      "vocab.json": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+      "ade20k_panoptic.json": "9d47d3bf5cedeefee0a41888b069bde254bf614f738ae43e4b423d1b2f321427"
+    }
+  },
+  "precision": "fp32, batch size 1, official processor",
+  "versions": {
+    "torch": "2.7.1+cu126",
+    "transformers": "4.57.3"
+  },
+  "settings": {
+    "score_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "overlap_threshold": 0.8
+  },
+  "implementation": "65b34e7758142de9a4202063f8ca1c6add767f07fafb9678d8e004a12339a710"
+}

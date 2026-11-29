@@ -1,0 +1,13 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+output_dir: outputs/improvement/direction_c_depth_sharpen_v1
+gammas: [1.25, 1.5, 2.0, 3.0]
+sample_ranges: [[3, 5], [4, 6], [5, 7]]
+min_side_samples: 5
+min_side_jump_ratio: 1.05
+max_side_iqr_over_jump: 0.5
+max_anchor_distance_px: 3
+max_absrel_increase_from_rgb: 0.001
+texture_gradient_percentile: 75
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

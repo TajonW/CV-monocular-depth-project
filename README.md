@@ -29,7 +29,14 @@ generated and verified. RGB-only UniDepthV2 ViT-S has also completed all 654
 NYU test images: AbsRel 0.114546, RMSE 0.398888 m, delta1 0.892217, without
 test-scale fitting. See [the metric guide](src/metric/README.md) and
 [the video guide](src/video/README.md). Case-based video analysis is documented
-in [the qualitative analysis](docs/video_qualitative_analysis.md). Part 3 is pending.
+in [the qualitative analysis](docs/video_qualitative_analysis.md).
+
+Part 3 Direction C evaluates edge-aware depth refinement on 654 NYU test images
+and includes a depth-aware background-blur demo. Read the
+[Part 3 report (PDF)](report/direction_c/part3_all_experiments_report.pdf)
+or the [editable report](report/direction_c/part3_all_experiments_report.md).
+The [reproduction guide](src/improvement/README.md) points to the code,
+evaluation tables, and case figures.
 
 For the completed CPU stereo experiment, use the verified direct dependencies:
 

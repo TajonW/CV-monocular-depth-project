@@ -1,0 +1,16 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+single_scale_run: outputs/improvement/direction_c_rgb_agreement_v1
+output_dir: outputs/improvement/direction_c_multiscale_v1
+blur_sigmas_px: [1.0, 2.0]
+cross_scale_angle_deg: 35
+cross_scale_radii_px: [1, 2]
+required_scales: [2, 3]
+pilot_radius_px: 2
+pilot_required_scales: 2
+max_absrel_increase_from_rgb: 0.001
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10
+narrow_min_gap_px: 3
+narrow_max_gap_px: 10
+narrow_match_tolerance_px: 2

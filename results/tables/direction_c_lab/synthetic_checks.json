@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "delta_lightness": 1.74560546875,
+  "delta_chroma": 72.84626770019531,
+  "raw_center_jump_m": 0.24870610237121582,
+  "lab_l_center_jump_m": 0.34152722358703613,
+  "lab_color_center_jump_m": 0.5919737815856934,
+  "zero_weight_max_error_m": 0.0,
+  "scaled_guide_max_error_m": 0.0,
+  "flat_stripes_unchanged": true,
+  "outside_band_exact": true
+}

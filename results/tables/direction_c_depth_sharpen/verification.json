@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "pool_size": 654,
+  "frozen_configuration_matches": true,
+  "rgb_array_reference_matched": true,
+  "baseline_and_rgb_metric_rows_matched": true,
+  "unchanged_outside_verified_shared_support": true,
+  "same_gt_masks_across_arms": true,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa"
+}

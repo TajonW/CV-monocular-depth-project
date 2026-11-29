@@ -1,0 +1,35 @@
+[
+  {
+    "matlab_index": 995,
+    "selection": "largest_improvement_vs_rgb",
+    "roi": [
+      111,
+      291,
+      250,
+      390
+    ],
+    "boundary_absrel_delta_vs_rgb": -0.0021946253137348215
+  },
+  {
+    "matlab_index": 15,
+    "selection": "median_nonzero_change_vs_rgb",
+    "roi": [
+      19,
+      199,
+      166,
+      306
+    ],
+    "boundary_absrel_delta_vs_rgb": -1.2534281279091841e-05
+  },
+  {
+    "matlab_index": 1109,
+    "selection": "largest_regression_vs_rgb",
+    "roi": [
+      460,
+      640,
+      340,
+      480
+    ],
+    "boundary_absrel_delta_vs_rgb": 0.0014476371173337693
+  }
+]

@@ -1,0 +1,11 @@
+# Preserve hashes used by the frozen Part 3 configurations.
+configs/direction_c*.yaml text eol=lf
+configs/metric.yaml text eol=lf
+src/improvement/*.py text eol=lf
+src/metric/data.py text eol=lf
+src/metric/metrics.py text eol=lf
+src/metric/engine.py text eol=lf
+report/direction_c/*.md text eol=lf
+report/direction_c/*.pdf binary
+# Preserve the generated audit tables byte-for-byte.
+results/tables/direction_c*/** -text

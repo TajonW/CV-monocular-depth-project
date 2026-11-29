@@ -1,0 +1,245 @@
+{
+  "official_test_images": 654,
+  "selected": {
+    "relative_median_residual_max": 0.03,
+    "absrel": 0.12010084495065591,
+    "boundary_absrel": 0.17374242908686607,
+    "delta_absrel_vs_rgb": 0.00013396597301219837,
+    "delta_boundary_vs_rgb": 0.001390271077969879,
+    "within_budget": true,
+    "selected": true
+  },
+  "methods": [
+    {
+      "method": "baseline",
+      "images": 654,
+      "absrel": 0.11454563736611406,
+      "rmse": 0.39888762120573146,
+      "delta1": 0.8922168587467723,
+      "boundary_absrel": 0.17017059401027138,
+      "nonboundary_absrel": 0.11007786817422982,
+      "sloped_absrel": 0.2169053698676305,
+      "common_sloped_absrel": 0.18918640062626227,
+      "changed_fraction": 0.0,
+      "postprocess_ms": 0.0,
+      "sloped_samples": 120903,
+      "common_sloped_samples": 29469,
+      "slope_images": 654,
+      "common_slope_images": 649,
+      "band_pixels": 21464319,
+      "median_support_pixels": 10894267,
+      "common_support_pixels": 6178871,
+      "common_fraction_of_band": 0.28786708770028996,
+      "reference_edges": 128918,
+      "measurable_edges": 85394,
+      "common_edges": 82548,
+      "profile_coverage": 0.6623900463860749,
+      "midpoint_mae_px": 1.3436282437967535,
+      "width_mae_px": 1.5315199585976906
+    },
+    {
+      "method": "local_rgb",
+      "images": 654,
+      "absrel": 0.11445827303612581,
+      "rmse": 0.397037649441585,
+      "delta1": 0.8923124757720634,
+      "boundary_absrel": 0.16887591984188502,
+      "nonboundary_absrel": 0.11008597895798036,
+      "sloped_absrel": 0.2111185466050418,
+      "common_sloped_absrel": 0.1842053804104611,
+      "changed_fraction": 0.13757354909272146,
+      "postprocess_ms": 13.806087613110758,
+      "sloped_samples": 120903,
+      "common_sloped_samples": 29469,
+      "slope_images": 654,
+      "common_slope_images": 649,
+      "band_pixels": 21464319,
+      "median_support_pixels": 10894267,
+      "common_support_pixels": 6178871,
+      "common_fraction_of_band": 0.28786708770028996,
+      "reference_edges": 128918,
+      "measurable_edges": 84035,
+      "common_edges": 82548,
+      "profile_coverage": 0.6518484618129353,
+      "midpoint_mae_px": 1.2116684115457221,
+      "width_mae_px": 2.1007845969881065
+    },
+    {
+      "method": "depth_sharpen",
+      "images": 654,
+      "absrel": 0.11454429527324157,
+      "rmse": 0.39910389450108436,
+      "delta1": 0.8922183393428871,
+      "boundary_absrel": 0.17014262262629506,
+      "nonboundary_absrel": 0.11007689078109144,
+      "sloped_absrel": 0.2172645752998895,
+      "common_sloped_absrel": 0.18955038355029144,
+      "changed_fraction": 0.06982605367167326,
+      "postprocess_ms": 21.573894952950052,
+      "sloped_samples": 120903,
+      "common_sloped_samples": 29469,
+      "slope_images": 654,
+      "common_slope_images": 649,
+      "band_pixels": 21464319,
+      "median_support_pixels": 10894267,
+      "common_support_pixels": 6178871,
+      "common_fraction_of_band": 0.28786708770028996,
+      "reference_edges": 128918,
+      "measurable_edges": 85591,
+      "common_edges": 82548,
+      "profile_coverage": 0.6639181495214012,
+      "midpoint_mae_px": 1.3516770424129663,
+      "width_mae_px": 1.436049872557224
+    },
+    {
+      "method": "same_region_median",
+      "images": 654,
+      "absrel": 0.1145488692923596,
+      "rmse": 0.3990765506240081,
+      "delta1": 0.8922118401027983,
+      "boundary_absrel": 0.17018242682837526,
+      "nonboundary_absrel": 0.1100795905762555,
+      "sloped_absrel": 0.21720155512925454,
+      "common_sloped_absrel": 0.18955038355029144,
+      "changed_fraction": 0.03960336304268013,
+      "postprocess_ms": 27.372420946668708,
+      "sloped_samples": 120903,
+      "common_sloped_samples": 29469,
+      "slope_images": 654,
+      "common_slope_images": 649,
+      "band_pixels": 21464319,
+      "median_support_pixels": 10894267,
+      "common_support_pixels": 6178871,
+      "common_fraction_of_band": 0.28786708770028996,
+      "reference_edges": 128918,
+      "measurable_edges": 85516,
+      "common_edges": 82548,
+      "profile_coverage": 0.6633363843683582,
+      "midpoint_mae_px": 1.3486515491545907,
+      "width_mae_px": 1.4535649052688466
+    },
+    {
+      "method": "same_region_plane",
+      "images": 654,
+      "absrel": 0.11455033208291988,
+      "rmse": 0.39905004224211577,
+      "delta1": 0.8922128463953958,
+      "boundary_absrel": 0.17020574476332398,
+      "nonboundary_absrel": 0.11007969033153626,
+      "sloped_absrel": 0.21715558946007343,
+      "common_sloped_absrel": 0.1894830059638973,
+      "changed_fraction": 0.039603273309582264,
+      "postprocess_ms": 27.836303057099922,
+      "sloped_samples": 120903,
+      "common_sloped_samples": 29469,
+      "slope_images": 654,
+      "common_slope_images": 649,
+      "band_pixels": 21464319,
+      "median_support_pixels": 10894267,
+      "common_support_pixels": 6178871,
+      "common_fraction_of_band": 0.28786708770028996,
+      "reference_edges": 128918,
+      "measurable_edges": 85547,
+      "common_edges": 82548,
+      "profile_coverage": 0.6635768472982826,
+      "midpoint_mae_px": 1.3459602800667982,
+      "width_mae_px": 1.4794621381369095
+    }
+  ],
+  "paired": {
+    "baseline": {
+      "boundary_absrel": {
+        "images": 654,
+        "mean_delta": 3.515075305260789e-05,
+        "improved": 324,
+        "tied": 1,
+        "worsened": 329
+      },
+      "sloped_absrel": {
+        "images": 654,
+        "mean_delta": 0.0002502195924429354,
+        "improved": 192,
+        "tied": 4,
+        "worsened": 458
+      },
+      "common_sloped_absrel": {
+        "images": 649,
+        "mean_delta": 0.00029660533763502706,
+        "improved": 277,
+        "tied": 0,
+        "worsened": 372
+      }
+    },
+    "local_rgb": {
+      "boundary_absrel": {
+        "images": 654,
+        "mean_delta": 0.0013298249214389504,
+        "improved": 158,
+        "tied": 1,
+        "worsened": 495
+      },
+      "sloped_absrel": {
+        "images": 654,
+        "mean_delta": 0.006037042855031629,
+        "improved": 80,
+        "tied": 3,
+        "worsened": 571
+      },
+      "common_sloped_absrel": {
+        "images": 649,
+        "mean_delta": 0.005277625553436198,
+        "improved": 181,
+        "tied": 0,
+        "worsened": 468
+      }
+    },
+    "depth_sharpen": {
+      "boundary_absrel": {
+        "images": 654,
+        "mean_delta": 6.31221370289098e-05,
+        "improved": 220,
+        "tied": 1,
+        "worsened": 433
+      },
+      "sloped_absrel": {
+        "images": 654,
+        "mean_delta": -0.00010898583981604387,
+        "improved": 412,
+        "tied": 4,
+        "worsened": 238
+      },
+      "common_sloped_absrel": {
+        "images": 649,
+        "mean_delta": -6.737758639413513e-05,
+        "improved": 378,
+        "tied": 0,
+        "worsened": 271
+      }
+    },
+    "same_region_median": {
+      "boundary_absrel": {
+        "images": 654,
+        "mean_delta": 2.331793494870405e-05,
+        "improved": 236,
+        "tied": 1,
+        "worsened": 417
+      },
+      "sloped_absrel": {
+        "images": 654,
+        "mean_delta": -4.5965669181095354e-05,
+        "improved": 410,
+        "tied": 4,
+        "worsened": 240
+      },
+      "common_sloped_absrel": {
+        "images": 649,
+        "mean_delta": -6.737758639413513e-05,
+        "improved": 378,
+        "tied": 0,
+        "worsened": 271
+      }
+    }
+  },
+  "frozen_sha256": "308a6afbee40426ad92cf980143ea89cdc9c735d3b098390e5b8ba356dbc897f",
+  "timing": "CPU only. Shared median includes the plane fit needed to define the common region. Excludes scoring and I/O."
+}

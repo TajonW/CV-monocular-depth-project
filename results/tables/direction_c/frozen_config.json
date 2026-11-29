@@ -1,0 +1,122 @@
+{
+  "filter": {
+    "radius": 4,
+    "epsilon": 0.0001,
+    "alpha": 0.5
+  },
+  "identity": {
+    "configs/direction_c.yaml": "cba3e0c48e43dc478bbe2ee5cb290810cbd4baa63764436facbf990442ecc7a5",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950",
+    "src/improvement/run_direction_c.py": "cf8ab330ca77d243745149b8e36c0a81e56c9140d9bd38d67b26e9cbd7b65560",
+    "src/improvement/edge_refinement.py": "2bcb4936effdb9282bc71e781ab55edf4ea7d75afa8de012d5393d0e3132b390",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a"
+  },
+  "settings": {
+    "metric_config": "configs/metric.yaml",
+    "baseline_run": "outputs/metric/nyu_test654",
+    "output_dir": "outputs/improvement",
+    "seed": 3201,
+    "tune_count": 600,
+    "pilot_count": 24,
+    "prediction_stride": 4,
+    "prediction_jump": 0.05,
+    "prediction_expansion": 3,
+    "gt_jump_ratio": 1.1,
+    "gt_expansion": 3,
+    "max_absrel_increase": 0.001,
+    "pilot_filter": {
+      "radius": 8,
+      "epsilon": 0.001,
+      "alpha": 0.5
+    },
+    "search": {
+      "radius": [
+        4,
+        8,
+        12
+      ],
+      "epsilon": [
+        0.0001,
+        0.001
+      ],
+      "alpha": [
+        0.5,
+        1.0
+      ]
+    }
+  },
+  "tuning_baseline": {
+    "absrel": 0.12009390845866158,
+    "boundary_absrel": 0.17370348954251222
+  },
+  "tuning_choice": {
+    "radius": 4,
+    "epsilon": 0.0001,
+    "alpha": 0.5,
+    "absrel": 0.11996687897764371,
+    "boundary_absrel": 0.1723521580088962,
+    "delta_absrel": -0.00012702948101786515,
+    "delta_boundary_absrel": -0.0013513315336160237,
+    "within_budget": true,
+    "selected": true
+  },
+  "validation_means": {
+    "baseline": {
+      "images": 195,
+      "boundary_images": 195,
+      "nonboundary_images": 195,
+      "absrel": 0.11126333393780977,
+      "rmse": 0.4025797932627869,
+      "delta1": 0.9089948881322121,
+      "boundary_absrel": 0.1677064311565294,
+      "nonboundary_absrel": 0.10666986913038742,
+      "postprocess_ms": 0.0,
+      "changed_fraction": 0.0,
+      "candidate_fraction": 0.1482397160742231
+    },
+    "local_smoothing": {
+      "images": 195,
+      "boundary_images": 195,
+      "nonboundary_images": 195,
+      "absrel": 0.11134254992593964,
+      "rmse": 0.39973283646075386,
+      "delta1": 0.9085058642453008,
+      "boundary_absrel": 0.16917109617813827,
+      "nonboundary_absrel": 0.10664928831505122,
+      "postprocess_ms": 13.686873333137601,
+      "changed_fraction": 0.14823911417221275,
+      "candidate_fraction": 0.1482397160742231
+    },
+    "global_rgb": {
+      "images": 195,
+      "boundary_images": 195,
+      "nonboundary_images": 195,
+      "absrel": 0.1111556664493969,
+      "rmse": 0.4001745439100014,
+      "delta1": 0.9090475975511186,
+      "boundary_absrel": 0.16634311445198327,
+      "nonboundary_absrel": 0.10666240775049315,
+      "postprocess_ms": 9.893279487434297,
+      "changed_fraction": 0.9999162926275601,
+      "candidate_fraction": 0.1482397160742231
+    },
+    "local_rgb": {
+      "images": 195,
+      "boundary_images": 195,
+      "nonboundary_images": 195,
+      "absrel": 0.11114146562847485,
+      "rmse": 0.40023980436394996,
+      "delta1": 0.9090849154757605,
+      "boundary_absrel": 0.16638966126595275,
+      "nonboundary_absrel": 0.1066425981781602,
+      "postprocess_ms": 15.273672820461424,
+      "changed_fraction": 0.1482371794871795,
+      "candidate_fraction": 0.1482397160742231
+    }
+  },
+  "validation_absrel_delta": -0.00012186830933491599,
+  "validation_boundary_delta": -0.0013167698905766356,
+  "passes_validation": true,
+  "note": "Parameters selected on the 600 development images only. Held-out validation is diagnostic; the same selection is evaluated once on the official test split."
+}

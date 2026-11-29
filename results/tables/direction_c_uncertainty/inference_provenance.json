@@ -1,0 +1,65 @@
+{
+  "pilot": {
+    "confidence_shape": [
+      480,
+      640
+    ],
+    "confidence_range": [
+      0.4810067117214203,
+      468.62945556640625
+    ],
+    "depth_exactly_matches_reference": true,
+    "max_absolute_rerun_depth_difference_m": 0.0,
+    "newly_inferred": 26,
+    "mean_ms": 30.337034613834337,
+    "peak_allocated_mib": 484.9580078125,
+    "network_shape": [
+      1,
+      3,
+      490,
+      644
+    ]
+  },
+  "development": {
+    "confidence_shape": [
+      480,
+      640
+    ],
+    "confidence_range": [
+      0.4226585626602173,
+      2980.9580078125
+    ],
+    "depth_exactly_matches_reference": true,
+    "max_absolute_rerun_depth_difference_m": 0.0,
+    "newly_inferred": 769,
+    "mean_ms": 30.50723446084075,
+    "peak_allocated_mib": 484.9580078125,
+    "network_shape": [
+      1,
+      3,
+      490,
+      644
+    ]
+  },
+  "test": {
+    "confidence_shape": [
+      480,
+      640
+    ],
+    "confidence_range": [
+      0.41103875637054443,
+      2980.9580078125
+    ],
+    "depth_exactly_matches_reference": true,
+    "max_absolute_rerun_depth_difference_m": 0.0,
+    "newly_inferred": 654,
+    "mean_ms": 30.34711712596629,
+    "peak_allocated_mib": 484.9580078125,
+    "network_shape": [
+      1,
+      3,
+      490,
+      644
+    ]
+  }
+}

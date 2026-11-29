@@ -1,0 +1,19 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+output_dir: outputs/improvement/direction_c_displacement_v1
+match_radius_px: 3
+max_normal_angle_deg: 50
+rgb_gradient_percentile: 75
+tangent_tolerance_px: 1
+opposite_match_margin_px: 0.5
+minimum_shift_px: 0.5
+coherence_radius_px: 2
+coherence_max_shift_difference_px: 1
+transition_padding_px: 0.5
+taper_extra_px: 1
+min_source_step_fraction: 0.05
+strengths: [0.25, 0.50, 0.75, 1.00]
+pilot_strength: 1.0
+max_absrel_increase_from_rgb: 0.001
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

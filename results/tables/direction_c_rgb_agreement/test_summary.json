@@ -1,0 +1,118 @@
+{
+  "official_test_images": 654,
+  "selected": {
+    "radius_px": 3,
+    "angle_deg": 50,
+    "absrel": 0.119991904607426,
+    "boundary_absrel": 0.172589552285365,
+    "delta_absrel_vs_rgb": 2.5025629782279846e-05,
+    "delta_boundary_vs_rgb": 0.00023739427646879419,
+    "within_budget": true,
+    "selected": true
+  },
+  "methods": [
+    {
+      "method": "baseline",
+      "images": 654,
+      "absrel": 0.11454563736611406,
+      "rmse": 0.39888762120573146,
+      "delta1": 0.8922168587467723,
+      "boundary_absrel": 0.17017059401027138,
+      "nonboundary_absrel": 0.11007786817422982,
+      "changed_fraction": 0.0,
+      "total_abs_update": 0.0,
+      "postprocess_ms": 0.0,
+      "texture_pairs": 69078245,
+      "new_texture_jumps": 0,
+      "new_texture_jump_rate": 0.0
+    },
+    {
+      "method": "local_rgb",
+      "images": 654,
+      "absrel": 0.11445827303612581,
+      "rmse": 0.397037649441585,
+      "delta1": 0.8923124757720634,
+      "boundary_absrel": 0.16887591984188502,
+      "nonboundary_absrel": 0.11008597895798036,
+      "changed_fraction": 0.13757354909272146,
+      "total_abs_update": 1130.8358290867156,
+      "postprocess_ms": 15.269903211057558,
+      "texture_pairs": 69078245,
+      "new_texture_jumps": 12875,
+      "new_texture_jump_rate": 0.00018638284745074228
+    },
+    {
+      "method": "position_only",
+      "images": 654,
+      "absrel": 0.11447316000150366,
+      "rmse": 0.39729588529340937,
+      "delta1": 0.8922990799024525,
+      "boundary_absrel": 0.1690848280167662,
+      "nonboundary_absrel": 0.11008376761639652,
+      "changed_fraction": 0.09382641414234644,
+      "total_abs_update": 933.8996022741911,
+      "postprocess_ms": 30.61735091746928,
+      "texture_pairs": 69078245,
+      "new_texture_jumps": 13096,
+      "new_texture_jump_rate": 0.0001895821180749453
+    },
+    {
+      "method": "position_direction",
+      "images": 654,
+      "absrel": 0.11447395914942186,
+      "rmse": 0.39732594184055053,
+      "delta1": 0.8923010604401126,
+      "boundary_absrel": 0.16909733088392043,
+      "nonboundary_absrel": 0.1100836723253105,
+      "changed_fraction": 0.08959349240191403,
+      "total_abs_update": 910.7316014894287,
+      "postprocess_ms": 30.54306681963539,
+      "texture_pairs": 69078245,
+      "new_texture_jumps": 13193,
+      "new_texture_jump_rate": 0.00019098632282855477
+    },
+    {
+      "method": "matched_strength",
+      "images": 654,
+      "absrel": 0.11446159835952957,
+      "rmse": 0.397303887220802,
+      "delta1": 0.8923286918247506,
+      "boundary_absrel": 0.16899551311506653,
+      "nonboundary_absrel": 0.11008091881428139,
+      "changed_fraction": 0.13757354268321448,
+      "total_abs_update": 910.7316029635956,
+      "postprocess_ms": 31.95693685020633,
+      "texture_pairs": 69078245,
+      "new_texture_jumps": 9260,
+      "new_texture_jump_rate": 0.00013405088678787366
+    }
+  ],
+  "paired_boundary_absrel": {
+    "local_rgb": {
+      "mean_delta": 0.00022141104203539613,
+      "improved": 192,
+      "tied": 1,
+      "worsened": 461
+    },
+    "position_only": {
+      "mean_delta": 1.2502867154238684e-05,
+      "improved": 289,
+      "tied": 4,
+      "worsened": 361
+    },
+    "matched_strength": {
+      "mean_delta": 0.00010181776885391476,
+      "improved": 266,
+      "tied": 1,
+      "worsened": 387
+    }
+  },
+  "frozen_config_sha256": "25b71a7b590d9a01910e15bd0b746018558032f4852bf82778758dad08b342af",
+  "baseline_gpu": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "total_mib": 8187.5,
+    "peak_allocated_mib": 484.9580078125,
+    "peak_reserved_mib": 602.0
+  },
+  "timing": "Single-thread CPU filtering and edge screening. Excludes data I/O and scoring. No model rerun or GPU refinement."
+}

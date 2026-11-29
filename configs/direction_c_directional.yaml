@@ -1,0 +1,15 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+single_scale_run: outputs/improvement/direction_c_rgb_agreement_v1
+output_dir: outputs/improvement/direction_c_directional_v1
+cross_edge_weights: [0.1, 0.3]
+iterations: [2, 4]
+pilot_cross_edge_weight: 0.1
+pilot_iterations: 2
+min_normal_coherence: 0.75
+max_absrel_increase_from_rgb: 0.001
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10
+narrow_min_gap_px: 3
+narrow_max_gap_px: 10
+narrow_match_tolerance_px: 2

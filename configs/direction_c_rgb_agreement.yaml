@@ -1,0 +1,11 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+output_dir: outputs/improvement/direction_c_rgb_agreement_v1
+radii_px: [1, 2, 3]
+angles_deg: [20, 35, 50]
+pilot_radius_px: 2
+pilot_angle_deg: 35
+rgb_gradient_percentile: 75
+max_absrel_increase_from_rgb: 0.001
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

@@ -1,0 +1,143 @@
+{
+  "125": {
+    "matlab_index": 125,
+    "split": "Official test",
+    "figure": "nyu_0125_directional.png",
+    "roi_y0_y1_x0_x1": [
+      271,
+      411,
+      460,
+      640
+    ],
+    "boundary_absrel": {
+      "baseline": 0.21937517144471183,
+      "local_rgb": 0.19395548343138683,
+      "same_region_gray": 0.2018468279797406,
+      "isotropic": 0.21536698958867423,
+      "directional": 0.21613546920136856,
+      "isotropic_equal": 0.21597484349558851,
+      "directional_equal": 0.21613546920136856
+    },
+    "profile": {
+      "y": 340.0,
+      "x": 577.0,
+      "nx": -0.9952226281166077,
+      "ny": 0.09763162583112717,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": 0.35750412940979004,
+        "baseline": -1.1737806797027588,
+        "local_rgb": -0.8030050992965698,
+        "same_region_gray": -0.852398157119751,
+        "isotropic": -1.1933401823043823,
+        "directional": -1.1905391216278076,
+        "isotropic_equal": -1.1889715194702148,
+        "directional_equal": -1.1905391216278076
+      },
+      "width_px": {
+        "truth": 4.812104225158691,
+        "baseline": 2.0260908603668213,
+        "local_rgb": 2.8648486137390137,
+        "same_region_gray": 3.1975038051605225,
+        "isotropic": 2.554819107055664,
+        "directional": 2.456448554992676,
+        "isotropic_equal": 2.4564528465270996,
+        "directional_equal": 2.456448554992676
+      }
+    }
+  },
+  "88": {
+    "matlab_index": 88,
+    "split": "Official test",
+    "figure": "nyu_0088_directional.png",
+    "roi_y0_y1_x0_x1": [
+      147,
+      287,
+      185,
+      365
+    ],
+    "boundary_absrel": {
+      "baseline": 0.7741946062303345,
+      "local_rgb": 0.7913670118917397,
+      "same_region_gray": 0.7913933877351665,
+      "isotropic": 0.7797578680006181,
+      "directional": 0.7786954964247009,
+      "isotropic_equal": 0.7787113326264319,
+      "directional_equal": 0.7786954964247009
+    },
+    "profile": {
+      "y": 205.0,
+      "x": 303.0,
+      "nx": 0.999832272529602,
+      "ny": 0.01831526681780815,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": 0.5290755033493042,
+        "baseline": -0.6365164518356323,
+        "local_rgb": -0.5456840395927429,
+        "same_region_gray": -0.5456840395927429,
+        "isotropic": -0.7175856232643127,
+        "directional": -0.7049146890640259,
+        "isotropic_equal": -0.7015656232833862,
+        "directional_equal": -0.7049146890640259
+      },
+      "width_px": {
+        "truth": 3.367124080657959,
+        "baseline": 1.4536281824111938,
+        "local_rgb": 4.648434638977051,
+        "same_region_gray": 4.648434638977051,
+        "isotropic": 1.8416064977645874,
+        "directional": 1.7652976512908936,
+        "isotropic_equal": 1.767000675201416,
+        "directional_equal": 1.7652976512908936
+      }
+    }
+  },
+  "915": {
+    "matlab_index": 915,
+    "split": "Development illustration",
+    "figure": "nyu_0915_directional.png",
+    "roi_y0_y1_x0_x1": [
+      186,
+      422,
+      150,
+      440
+    ],
+    "boundary_absrel": {
+      "baseline": 0.11030775231275353,
+      "local_rgb": 0.10937048292344906,
+      "same_region_gray": 0.10919819167761682,
+      "isotropic": 0.11017533287241218,
+      "directional": 0.11015304853787188,
+      "isotropic_equal": 0.11016200934638432,
+      "directional_equal": 0.11015304853787188
+    },
+    "profile": {
+      "y": 355.0,
+      "x": 284.0,
+      "nx": -0.4527343511581421,
+      "ny": 0.8916454911231995,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": -0.44570255279541016,
+        "baseline": 1.752023458480835,
+        "local_rgb": 0.9819778203964233,
+        "same_region_gray": 1.0000256299972534,
+        "isotropic": 1.7324469089508057,
+        "directional": 1.7424302101135254,
+        "isotropic_equal": 1.7353397607803345,
+        "directional_equal": 1.7424302101135254
+      },
+      "width_px": {
+        "truth": 1.1635551452636719,
+        "baseline": 3.7162108421325684,
+        "local_rgb": 5.1193013191223145,
+        "same_region_gray": 5.114290714263916,
+        "isotropic": 4.271340370178223,
+        "directional": 4.172980308532715,
+        "isotropic_equal": 4.165254592895508,
+        "directional_equal": 4.172980308532715
+      }
+    }
+  }
+}

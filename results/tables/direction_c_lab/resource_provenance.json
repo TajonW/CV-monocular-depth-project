@@ -1,0 +1,20 @@
+{
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "total_gpu_mib": 8187.5,
+  "torch": "2.7.1+cu126",
+  "cuda": "12.6",
+  "network_shape": [
+    1,
+    3,
+    490,
+    644
+  ],
+  "warmup_runs_per_method": 2,
+  "frozen_sha256": "f03f652fa8dcab61e7000a6538d8809a8d17cbbf54160f8e2f4e65a19f38da92",
+  "verified_output_digests": 2616,
+  "benchmark_source_sha256": {
+    "src/improvement/benchmark_direction_c_lab.py": "c372bdb1424f130a9fa0c0d66ca0750caeffd68f5467eafc0eddf2e2e12087c5",
+    "src/improvement/benchmark_direction_c_displacement.py": "7992ac3d436b259d5e0736f470e400ca965b38e7356ca9aafffb296da93acdeb"
+  },
+  "timing_scope": "Loaded RGB to CPU depth, including one model forward and CPU postprocessing. CUDA synchronized, method order rotated, disk and scoring excluded. Peaks are from the warmed PyTorch allocator."
+}

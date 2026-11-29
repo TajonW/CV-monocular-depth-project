@@ -1,0 +1,39 @@
+{
+  "matlab_index": 125,
+  "y": 341,
+  "x_start": 565,
+  "x_stop": 594,
+  "values": {
+    "truth": {
+      "midpoint_px": 576.7093846797943,
+      "width_10_90_px": 4.895988464355469,
+      "absolute_midpoint_error_px": 0.0
+    },
+    "baseline": {
+      "midpoint_px": 578.2588365972042,
+      "width_10_90_px": 2.0940111875534058,
+      "absolute_midpoint_error_px": 1.5494519174098969
+    },
+    "local_rgb": {
+      "midpoint_px": 577.90443110466,
+      "width_10_90_px": 3.0859702825546265,
+      "absolute_midpoint_error_px": 1.1950464248657227
+    },
+    "position_only": {
+      "midpoint_px": 577.90443110466,
+      "width_10_90_px": 3.0859702825546265,
+      "absolute_midpoint_error_px": 1.1950464248657227
+    },
+    "position_direction": {
+      "midpoint_px": 577.90443110466,
+      "width_10_90_px": 3.0859702825546265,
+      "absolute_midpoint_error_px": 1.1950464248657227
+    },
+    "matched_strength": {
+      "midpoint_px": 578.0501500740647,
+      "width_10_90_px": 2.5597605872899294,
+      "absolute_midpoint_error_px": 1.34076539427042
+    }
+  },
+  "scope": "Single illustrative scanline. Equal profile region across methods; each side uses its own median depth."
+}
