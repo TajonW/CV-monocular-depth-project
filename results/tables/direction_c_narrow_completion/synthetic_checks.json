@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "recovered_widening_edge": true,
+  "length_limit_verified": true,
+  "no_texture_stripe_update": true,
+  "transpose_equivalent": true,
+  "outside_strip_exact": true
+}

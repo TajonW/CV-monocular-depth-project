@@ -395,3 +395,8 @@ python -m src.improvement.render_direction_c_directional
 ```
 
 复用 Part 2、局部灰度和位置＋走向实验的缓存。另行复现可复制 YAML 更改 `output_dir`，各阶段传入同一 `--config`。渲染可用 `--tables` 和 `--figures` 指定独立目录。 [完整数据和核验](../../results/tables/direction_c_directional) · [门框、货架和椅子案例](../../results/figures/direction_c_directional)
+
+## Direction C 后续实验
+
+- [窄结构缺失边界补全](../../results/tables/direction_c_narrow_completion/README.md) 比较单侧外推和双侧 RGB 轮廓引导，附 654 张测试图的缺边恢复率和纹理反例。
+- [学习式细化筛选](../../results/tables/direction_c_learned_gate/README.md) 比较相同改动量下的更新分配。无 confidence 的学习组把边界 AbsRel 从等量均匀组的 0.169296 降到 0.166498。
