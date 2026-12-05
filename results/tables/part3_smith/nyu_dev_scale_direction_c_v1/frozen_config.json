@@ -1,0 +1,69 @@
+{
+  "scale": 0.94,
+  "arms": {
+    "A": "raw",
+    "B": "scale",
+    "C": "local_gray",
+    "D": "scale_then_local_gray"
+  },
+  "direction_c_filter": {
+    "radius": 4,
+    "epsilon": 0.0001,
+    "alpha": 0.5
+  },
+  "direction_c_bands": {
+    "prediction_stride": 4,
+    "prediction_jump": 0.05,
+    "prediction_expansion": 3,
+    "gt_jump_ratio": 1.1,
+    "gt_expansion": 3
+  },
+  "direction_c_source_sha256": {
+    "configs/direction_c.yaml": "cba3e0c48e43dc478bbe2ee5cb290810cbd4baa63764436facbf990442ecc7a5",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950",
+    "src/improvement/run_direction_c.py": "cf8ab330ca77d243745149b8e36c0a81e56c9140d9bd38d67b26e9cbd7b65560",
+    "src/improvement/edge_refinement.py": "2bcb4936effdb9282bc71e781ab55edf4ea7d75afa8de012d5393d0e3132b390",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a"
+  },
+  "crop": [
+    45,
+    471,
+    41,
+    601
+  ],
+  "valid_gt": "finite and strictly (0.001,10) m",
+  "clip_after_all_transforms": [
+    0.001,
+    10.0
+  ],
+  "grouping": {
+    "cv": 240,
+    "final": 30
+  },
+  "aggregation": "image-equal mean",
+  "dtype_protocol": "Keep the original FP32 map in A and C. Compute 0.94 times raw in FP64 as previously scored. Pass that exact scaled FP64 map into the same frozen local branch for D. Use the original FP32 RGB guide and mask operations in both local arms.",
+  "case_rule": "Use the 240-image cohort. Take the upper middle row sorted by (D-B boundary delta, MATLAB ID) among boundary gains with D whole-image AbsRel below A, and among boundary regressions separately.",
+  "input_sha256": {
+    "split.csv": "bec5d0335d9fba31d75bc18e93301dd586b6814bc74a6380892a99e396ad2452",
+    "development_prediction_manifest.csv": "602e535c2af4eb62748149caf8580063ea7dbbf47506755a530907e3b86bbeaf",
+    "cv_per_image.csv": "fe269eddaf2840e36b43a0323f96007b93ed843bfa2fbc0f87eee36789545ff8",
+    "final_per_image.csv": "4634b08ad5b305acd15fdb4c136149e6b4b357c192ab2f66657433d11f480bc4"
+  },
+  "historical_split_sha256": "04c20f92487f3ff9a5c21bbd8c3958be4fe023715a7be8acaf98a87246bb5bc2",
+  "bootstrap": {
+    "seed": 3208,
+    "draws": 10000,
+    "generator": "PCG64",
+    "unit": "paired capture scene",
+    "statistic": "Image-equal paired mean, weighted by image counts of sampled scene clusters"
+  },
+  "software": {
+    "python": "3.10.22",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "h5py": "3.14.0",
+    "opencv": "5.0.0",
+    "opencv_threads": 1
+  }
+}

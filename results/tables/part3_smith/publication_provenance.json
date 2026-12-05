@@ -1,0 +1,23 @@
+{
+  "base_commit": "f20407f9daf2ffcc11674110a82c74958bf550b5",
+  "changes": "The published copy replaces machine-specific run and cache paths. Referenced file hashes follow those replacements. Scores, IDs, parameters and source hashes are unchanged.",
+  "modified_metadata": {
+    "nyu_test654_fixed094_v1/frozen_config.json": {
+      "original_sha256": "6c1f3f9d5e28523ab441951854063b30b9b77b648527d7f52e181928f4e16222",
+      "published_sha256": "4842790d6201a1e567b50e851fc2e82a271a0f1cedd9d949876df53c4ccf0922"
+    },
+    "nyu_test654_fixed094_v1/preflight.json": {
+      "original_sha256": "ecf8fbbf105a17fd609e6c5ae98a3d8137b3997a71f4bf67303a9602980f659c",
+      "published_sha256": "b8744559f4a3ccc62c650e0338a0e559c24c53b878f021875618334685836560"
+    },
+    "nyu_dev_optimization_v1/development_prediction_manifest.csv": {
+      "original_sha256": "9abdfc6dffac28d62401a4d588a0055fe10a199e5eea3b76273d58b4646ea938",
+      "published_sha256": "602e535c2af4eb62748149caf8580063ea7dbbf47506755a530907e3b86bbeaf"
+    },
+    "nyu_dev_scale_direction_c_v1/frozen_config.json": {
+      "original_sha256": "482d72223703da39df50cc2041195bc1ee38f87bea36c0c2764cd8bda8b468ea",
+      "published_sha256": "1f289abee9826ae0f0501fd71937d54dae214939dfe595e75ef12a469e1a24ca"
+    }
+  },
+  "unchanged_payload_files": 50
+}

@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "csv_recomputation": {
+    "arm_rows": 1080,
+    "ab_reference_rows": 540,
+    "prior_max_difference": {
+      "A": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0
+      },
+      "B": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0
+      }
+    },
+    "cohort_metric_rows": 40,
+    "paired_summary_rows": 50,
+    "scene_rows": 6200,
+    "dir_c_overlap_and_cases_recomputed": true,
+    "selected_comparisons": {
+      "cv:D-C:absrel": {
+        "mean": -0.01583318480699925,
+        "wins": 148,
+        "losses": 92,
+        "interval": [
+          -0.021368899337049736,
+          -0.01032449930006378
+        ]
+      },
+      "cv:D-B:boundary_absrel": {
+        "mean": -0.0014770315266206297,
+        "wins": 186,
+        "losses": 54,
+        "interval": [
+          -0.001761989491340278,
+          -0.0011903663033326032
+        ]
+      },
+      "cv:interaction:boundary_absrel": {
+        "mean": -0.0003212636841175951,
+        "wins": 140,
+        "losses": 100,
+        "interval": [
+          -0.0004845790744539145,
+          -0.0001636582589095153
+        ]
+      },
+      "final:D-C:absrel": {
+        "mean": -0.028081480016245015,
+        "wins": 20,
+        "losses": 10,
+        "interval": [
+          -0.04069697438481543,
+          -0.015493117884853153
+        ]
+      },
+      "final:D-B:boundary_absrel": {
+        "mean": -0.0014365937820226488,
+        "wins": 22,
+        "losses": 8,
+        "interval": [
+          -0.0025770673846321986,
+          -0.0005311860514794293
+        ]
+      },
+      "final:interaction:boundary_absrel": {
+        "mean": -0.00053747889225418,
+        "wins": 19,
+        "losses": 11,
+        "interval": [
+          -0.0011097553265378174,
+          -9.022706876473883e-05
+        ]
+      }
+    }
+  },
+  "raw_recomputation": {
+    "distinct_input_maps": 270,
+    "raw_arm_rows": 1080,
+    "all_map_hashes_verified": true,
+    "independent_gt_masks": true,
+    "order_diagnostic_recomputed": true,
+    "max_metric_difference": {
+      "A": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0,
+        "boundary_absrel": 0.0,
+        "nonboundary_absrel": 0.0
+      },
+      "B": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0,
+        "boundary_absrel": 0.0,
+        "nonboundary_absrel": 0.0
+      },
+      "C": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0,
+        "boundary_absrel": 0.0,
+        "nonboundary_absrel": 0.0
+      },
+      "D": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0,
+        "boundary_absrel": 0.0,
+        "nonboundary_absrel": 0.0
+      }
+    }
+  },
+  "seconds": 31.83372059999965
+}

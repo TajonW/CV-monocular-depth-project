@@ -9,3 +9,8 @@ report/direction_c/*.md text eol=lf
 report/direction_c/*.pdf binary
 # Preserve the generated audit tables byte-for-byte.
 results/tables/direction_c*/** -text
+
+# Preserve the exact bytes and final newlines of the executed scripts and evidence.
+scripts/*smith*.py -text whitespace=cr-at-eol,-blank-at-eof
+src/improvement/run_smith*.py -text whitespace=cr-at-eol,-blank-at-eof
+results/tables/part3_smith/** -text whitespace=cr-at-eol

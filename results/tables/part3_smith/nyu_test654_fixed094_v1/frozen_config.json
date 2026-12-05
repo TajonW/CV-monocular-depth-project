@@ -1,0 +1,144 @@
+{
+  "run_name": "nyu_test654_fixed094_v1",
+  "output": "outputs/smith_scale_calibration/nyu_test654_fixed094_v1",
+  "review_branch": "part3/smith-followup",
+  "review_head": "bb4af49e9dff285e068d73272f65aef55434cec7",
+  "old_clone_head": "de49b614253276a092c5df9c45eaba5a86f1f2d8",
+  "unidepth_head": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+  "software": {
+    "python": "3.10.22",
+    "platform": "Windows-10-10.0.22000-SP0",
+    "numpy": "2.2.6",
+    "h5py": "3.14.0",
+    "hdf5": "1.14.6",
+    "scipy": "1.15.3"
+  },
+  "development_evidence_sha256": {
+    "nyu_dev_60x60_v1/plan.json": "299fc282c5dca5ba89202cba29adde43a4cead725b4c3e2cdd8bb4670a6d1290",
+    "nyu_dev_60x60_v1/frozen_scale.json": "b43c25622f1a453f7a7ee2bb0238722f4adbaf9aba7457b6b98afe8c987f8366",
+    "nyu_dev_60x60_v1/summary.json": "ce502b6abbf97f344a482294e7d4f67fa3c50f348105eb039cb358f77b189622",
+    "nyu_dev_60x60_v1/tune_ids.json": "2c3b12dd3c568403997b9a2c55ba8861321b8c58fcb3ab389a4d8bf7aa16424f",
+    "nyu_dev_60x60_v1/validation_ids.json": "3695ec3615e445d9b2fa01e9948746cec9e480c60b4c01894ec51c548d2452cf",
+    "nyu_dev_60x60_v1/scenes.json": "7114b2ef20a8722820d0eec1682419c960e29944313488f4717864b2f0172881",
+    "nyu_dev_60x60_v1/tune_grid.csv": "ffb0336ead4d76e52078bc549c2485bf9f608677f68ebdfdc55efaad1b98dd95",
+    "nyu_dev_60x60_v1/validation_metrics.csv": "dd3ecfc86924fb85e6969f9b97105f34954c339bfbabe8d94da8bf2003d2ef9f",
+    "nyu_dev_sceneholdout_v1/plan.json": "e84c6a38477898f29c1c7da65a1f10ebf25d520431a8fe6eabe8a06fdf2b2dd0",
+    "nyu_dev_sceneholdout_v1/summary.json": "8bdbbefa5e662fe4220fdb09db52d5431a83f81ee305dd4cf269903ba0ecc5a7",
+    "nyu_dev_sceneholdout_v1/excluded_scenes.json": "58410f26d5b28bd510c99debdcf2fe0d804ccaade926979a834683621964b3c8",
+    "nyu_dev_sceneholdout_v1/sample_ids.json": "5ccb71f95d86cb756f837cc26582995e0b30d8582c7b30705fa6bcd227a02cc0",
+    "nyu_dev_sceneholdout_v1/sample.csv": "ebd0e396177c9412c3633a2441aa2fa9ed3eb6a70e2aeb6975d8478336325eaa",
+    "nyu_dev_sceneholdout_v1/per_image_metrics.csv": "ddd5dee61ff3c51077b7a2b8944d9283f3e1ce72c6b8e76b3c780be30e4ddfbb",
+    "nyu_dev_sceneholdout_v1/per_scene_metrics.csv": "e9cb6f14e83348f678f8cb716cb0e786cb2d6126205b3ac6715b87092e97f85c"
+  },
+  "scales": {
+    "baseline": 1.0,
+    "calibrated": 0.94
+  },
+  "expected_images": 654,
+  "crop": [
+    45,
+    471,
+    41,
+    601
+  ],
+  "truth": "NYU filled depths, transposed from 640x480",
+  "valid_gt": "finite and strictly between 0.001 and 10 m",
+  "prediction": "Read the same 480x640 pre-clip CPU FP32 metric map for both conditions",
+  "prediction_clip_m": [
+    0.001,
+    10.0
+  ],
+  "scale_before_clipping": true,
+  "aggregation": "equal weighting of image-level metrics",
+  "legacy_metric_tolerance": 1e-12,
+  "legacy_mean_metrics": {
+    "absrel": 0.11460864325564823,
+    "rmse_m": 0.3989488139619454,
+    "delta1": 0.8921032438258502
+  },
+  "inference_provenance": {
+    "model": "lpiccinelli/unidepth-v2-vits14",
+    "model_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "upstream_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "device": "CPU",
+    "precision": "float32",
+    "cpu_threads": 4,
+    "inference_input": "RGB only, uint8 CHW, official infer preprocessing, default resolution bounds",
+    "raw_output": "float32 480 x 640 before crop and value clipping",
+    "versions": {
+      "torch": "2.6.0+cpu",
+      "torchvision": "0.21.0+cpu",
+      "numpy": "2.2.6",
+      "h5py": "3.14.0",
+      "scipy": "1.15.3",
+      "psutil": "7.1.3",
+      "huggingface-hub": "0.34.4"
+    }
+  },
+  "assets": {
+    "dataset": {
+      "relative_path": "data/nyu/nyu_depth_v2_labeled.mat",
+      "bytes": 2972037809,
+      "sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa"
+    },
+    "splits": {
+      "relative_path": "data/nyu/splits.mat",
+      "bytes": 2626,
+      "sha256": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee"
+    },
+    "model_config": {
+      "relative_path": "checkpoints/nyu/unidepth-v2-vits14/config.json",
+      "bytes": 3483,
+      "sha256": "ecc1f898690debe387d10329cca5d9d66a0a447ce83c3a2a7ae3673c7ce43cfe"
+    },
+    "weights": {
+      "relative_path": "checkpoints/nyu/unidepth-v2-vits14/model.safetensors",
+      "bytes": 136777580,
+      "sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648"
+    },
+    "legacy_metrics": {
+      "relative_path": "outputs/nyu/unidepth_v2_vits14_test654/per_image.csv",
+      "bytes": 140429,
+      "sha256": "f98cbd6c93b010b0d75e88018d4d0aba5e1cea5aa94d270ddeeb970876a37c99"
+    },
+    "legacy_run": {
+      "relative_path": "outputs/nyu/unidepth_v2_vits14_test654/run.json",
+      "bytes": 2538,
+      "sha256": "7221c6b0030f776e896bff121da0bc1ed1ec46801db57de48b8377a45d00207c"
+    },
+    "legacy_acceptance": {
+      "relative_path": "outputs/nyu/unidepth_v2_vits14_test654/acceptance.json",
+      "bytes": 605,
+      "sha256": "ccb7656ccc5d7bb52527338e0bb81fa574bf6ee9c8cafcf1de7a3eabf8dd957f"
+    }
+  },
+  "old_prediction_run": "outputs/nyu/unidepth_v2_vits14_test654",
+  "case_selection": "Sort strictly improving and strictly regressing groups separately by signed AbsRel change then MATLAB ID; select the upper middle row in each group.",
+  "bootstrap": {
+    "seed": 3205,
+    "draws": 10000,
+    "generator": "Python random.Random",
+    "resampling_unit": "paired capture scene",
+    "coverage": 0.95,
+    "statistic": "image-weighted mean paired AbsRel change using all images of sampled scenes"
+  },
+  "scene_mapping": {
+    "method": "Concrete NYU HDF5 scenes joined to raw capture families across the labeled dataset",
+    "aliases": "RGB and depth folders must agree. Alphabetic suffixes of a numbered capture family are grouped.",
+    "test_scene_groups": 215,
+    "shared_with_official_development_groups": [
+      "bookstore_0000"
+    ],
+    "shared_with_either_calibration_development_experiment": [
+      "bookstore_0000"
+    ]
+  },
+  "scoring_source_sha256": {
+    "scripts/run_smith_fixed_nyu.py": "6ef97c7a8d7b473246c8840f558f02f1cfe4bfde4719ecc4f21e171d8cd61a1f",
+    "scripts/verify_smith_fixed_nyu.py": "828d5cc6685768634b0ada0465679b1f7162565ccce5a82b10178e6e8b45d3a8",
+    "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "src/improvement/run_smith_scale_calibration.py": "b2010ab792b3c4d464da3d297daaf35a6e4b083a344933809cd3b763df897ffa",
+    "src/improvement/run_smith_scene_holdout.py": "37d57fc2d705b20e7358da20d8a04d0ac2a585bd4b254563d9389c69b334c883"
+  }
+}

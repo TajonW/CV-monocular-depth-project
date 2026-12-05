@@ -1,0 +1,1550 @@
+[
+  {
+    "scene": "basement_0001",
+    "used_development_ids": [
+      496
+    ],
+    "total_development_ids": 7
+  },
+  {
+    "scene": "bathroom_0001",
+    "used_development_ids": [
+      170
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bathroom_0002",
+    "used_development_ids": [
+      45
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0006",
+    "used_development_ids": [
+      49
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bathroom_0010",
+    "used_development_ids": [
+      652
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0011",
+    "used_development_ids": [
+      654
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0013",
+    "used_development_ids": [
+      659
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0014",
+    "used_development_ids": [
+      662
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0016",
+    "used_development_ids": [
+      667
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0019",
+    "used_development_ids": [
+      675
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0023",
+    "used_development_ids": [
+      682
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0028",
+    "used_development_ids": [
+      692
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0030",
+    "used_development_ids": [
+      696
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0033",
+    "used_development_ids": [
+      700
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0034",
+    "used_development_ids": [
+      702
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0035",
+    "used_development_ids": [
+      705
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bathroom_0039",
+    "used_development_ids": [
+      716
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0041",
+    "used_development_ids": [
+      719
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0045",
+    "used_development_ids": [
+      730
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0048",
+    "used_development_ids": [
+      736
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0049",
+    "used_development_ids": [
+      737
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0050",
+    "used_development_ids": [
+      739
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bathroom_0051",
+    "used_development_ids": [
+      740
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0053",
+    "used_development_ids": [
+      497
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bathroom_0056",
+    "used_development_ids": [
+      504
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bathroom_0057",
+    "used_development_ids": [
+      507
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0004",
+    "used_development_ids": [
+      177
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0012",
+    "used_development_ids": [
+      58
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0014",
+    "used_development_ids": [
+      65
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0015",
+    "used_development_ids": [
+      67
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0016",
+    "used_development_ids": [
+      70
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "bedroom_0017",
+    "used_development_ids": [
+      73,
+      75
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0019",
+    "used_development_ids": [
+      82
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0020",
+    "used_development_ids": [
+      217
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0021",
+    "used_development_ids": [
+      219
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0025",
+    "used_development_ids": [
+      909
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0026",
+    "used_development_ids": [
+      913,
+      915
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0028",
+    "used_development_ids": [
+      922
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0031",
+    "used_development_ids": [
+      929
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0033",
+    "used_development_ids": [
+      936
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0034",
+    "used_development_ids": [
+      938
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0036",
+    "used_development_ids": [
+      943
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0038",
+    "used_development_ids": [
+      949
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0039",
+    "used_development_ids": [
+      951
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0041",
+    "used_development_ids": [
+      955
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0042",
+    "used_development_ids": [
+      958
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0045",
+    "used_development_ids": [
+      964
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0047",
+    "used_development_ids": [
+      969
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0051",
+    "used_development_ids": [
+      982,
+      984
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "bedroom_0052",
+    "used_development_ids": [
+      988
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0053",
+    "used_development_ids": [
+      989
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0056",
+    "used_development_ids": [
+      996
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0057",
+    "used_development_ids": [
+      998
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0059",
+    "used_development_ids": [
+      1005
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0060",
+    "used_development_ids": [
+      1008
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0062",
+    "used_development_ids": [
+      1016
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "bedroom_0063",
+    "used_development_ids": [
+      1018
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0065",
+    "used_development_ids": [
+      1025
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0066",
+    "used_development_ids": [
+      1028
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0067",
+    "used_development_ids": [
+      1029
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0069",
+    "used_development_ids": [
+      1035,
+      1036,
+      1037
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0071",
+    "used_development_ids": [
+      1042
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0072",
+    "used_development_ids": [
+      1044
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0074",
+    "used_development_ids": [
+      1051
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0076",
+    "used_development_ids": [
+      1056
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0078",
+    "used_development_ids": [
+      1059
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0079",
+    "used_development_ids": [
+      1063
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0080",
+    "used_development_ids": [
+      1067
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0081",
+    "used_development_ids": [
+      1070
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0082",
+    "used_development_ids": [
+      1073
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0086",
+    "used_development_ids": [
+      1087
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0090",
+    "used_development_ids": [
+      1097
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0094",
+    "used_development_ids": [
+      1105
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0096",
+    "used_development_ids": [
+      1111
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0097",
+    "used_development_ids": [
+      1113
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0098",
+    "used_development_ids": [
+      1115
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0100",
+    "used_development_ids": [
+      1120
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0104",
+    "used_development_ids": [
+      1134
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0106",
+    "used_development_ids": [
+      1138
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0107",
+    "used_development_ids": [
+      1142
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0113",
+    "used_development_ids": [
+      1160,
+      1161
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0118",
+    "used_development_ids": [
+      1172
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0120",
+    "used_development_ids": [
+      1177
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0125",
+    "used_development_ids": [
+      1187
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0126",
+    "used_development_ids": [
+      1191
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0129",
+    "used_development_ids": [
+      1198
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0130",
+    "used_development_ids": [
+      1199,
+      1200
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "bedroom_0132",
+    "used_development_ids": [
+      514
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "bedroom_0136",
+    "used_development_ids": [
+      527
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bedroom_0138",
+    "used_development_ids": [
+      535
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "bedroom_0140",
+    "used_development_ids": [
+      540,
+      542
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "bookstore_0000",
+    "used_development_ids": [
+      102,
+      109
+    ],
+    "total_development_ids": 25
+  },
+  {
+    "scene": "cafe_0001",
+    "used_development_ids": [
+      123
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "classroom_0003",
+    "used_development_ids": [
+      287
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0004",
+    "used_development_ids": [
+      288,
+      289
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0005",
+    "used_development_ids": [
+      291
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0006",
+    "used_development_ids": [
+      292
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "classroom_0011",
+    "used_development_ids": [
+      306
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0012",
+    "used_development_ids": [
+      309
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0016",
+    "used_development_ids": [
+      314
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "classroom_0018",
+    "used_development_ids": [
+      318
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "classroom_0022",
+    "used_development_ids": [
+      324
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "computer_lab_0002",
+    "used_development_ids": [
+      338
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "conference_room_0001",
+    "used_development_ids": [
+      340
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "conference_room_0002",
+    "used_development_ids": [
+      342
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dinette_0001",
+    "used_development_ids": [
+      344
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "dining_room_0001",
+    "used_development_ids": [
+      1342
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "dining_room_0002",
+    "used_development_ids": [
+      1346
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "dining_room_0004",
+    "used_development_ids": [
+      1350
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "dining_room_0007",
+    "used_development_ids": [
+      1357,
+      1358,
+      1360
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "dining_room_0008",
+    "used_development_ids": [
+      1362
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "dining_room_0012",
+    "used_development_ids": [
+      1370
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dining_room_0013",
+    "used_development_ids": [
+      1375
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "dining_room_0014",
+    "used_development_ids": [
+      1376
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dining_room_0015",
+    "used_development_ids": [
+      1379
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "dining_room_0016",
+    "used_development_ids": [
+      1382
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dining_room_0019",
+    "used_development_ids": [
+      1393
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dining_room_0023",
+    "used_development_ids": [
+      1402
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "dining_room_0029",
+    "used_development_ids": [
+      1419
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "dining_room_0031",
+    "used_development_ids": [
+      1426
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "dining_room_0033",
+    "used_development_ids": [
+      1435
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "dining_room_0037",
+    "used_development_ids": [
+      545
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "excercise_room_0001",
+    "used_development_ids": [
+      350
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "furniture_store_0001",
+    "used_development_ids": [
+      235
+    ],
+    "total_development_ids": 16
+  },
+  {
+    "scene": "furniture_store_0002",
+    "used_development_ids": [
+      240
+    ],
+    "total_development_ids": 11
+  },
+  {
+    "scene": "home_office_0006",
+    "used_development_ids": [
+      372
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "home_office_0007",
+    "used_development_ids": [
+      379
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "home_office_0008",
+    "used_development_ids": [
+      381
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "home_office_0011",
+    "used_development_ids": [
+      392
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "home_office_0013",
+    "used_development_ids": [
+      552
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "home_storage_0001",
+    "used_development_ids": [
+      401
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "indoor_balcony_0001",
+    "used_development_ids": [
+      404
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "kitchen_0003",
+    "used_development_ids": [
+      205
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0006",
+    "used_development_ids": [
+      130
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "kitchen_0008",
+    "used_development_ids": [
+      135
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "kitchen_0010",
+    "used_development_ids": [
+      141
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0016",
+    "used_development_ids": [
+      251
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "kitchen_0017",
+    "used_development_ids": [
+      253
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "kitchen_0019",
+    "used_development_ids": [
+      753
+    ],
+    "total_development_ids": 14
+  },
+  {
+    "scene": "kitchen_0028",
+    "used_development_ids": [
+      791,
+      793
+    ],
+    "total_development_ids": 7
+  },
+  {
+    "scene": "kitchen_0029",
+    "used_development_ids": [
+      797
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "kitchen_0031",
+    "used_development_ids": [
+      807,
+      808
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "kitchen_0033",
+    "used_development_ids": [
+      819,
+      820
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "kitchen_0035",
+    "used_development_ids": [
+      824,
+      829
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "kitchen_0037",
+    "used_development_ids": [
+      831
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "kitchen_0041",
+    "used_development_ids": [
+      847,
+      849
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "kitchen_0043",
+    "used_development_ids": [
+      853,
+      854,
+      855
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0045",
+    "used_development_ids": [
+      865
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "kitchen_0047",
+    "used_development_ids": [
+      873
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0048",
+    "used_development_ids": [
+      877
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0049",
+    "used_development_ids": [
+      882
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0050",
+    "used_development_ids": [
+      885
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "kitchen_0051",
+    "used_development_ids": [
+      891
+    ],
+    "total_development_ids": 7
+  },
+  {
+    "scene": "kitchen_0052",
+    "used_development_ids": [
+      899
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "kitchen_0053",
+    "used_development_ids": [
+      902
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "kitchen_0059",
+    "used_development_ids": [
+      574
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "kitchen_0060",
+    "used_development_ids": [
+      578
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "laundry_room_0001",
+    "used_development_ids": [
+      405,
+      407
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0000",
+    "used_development_ids": [
+      55
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "living_room_0004",
+    "used_development_ids": [
+      146
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "living_room_0005",
+    "used_development_ids": [
+      151
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "living_room_0006",
+    "used_development_ids": [
+      152
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "living_room_0010",
+    "used_development_ids": [
+      158
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0011",
+    "used_development_ids": [
+      161
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0012",
+    "used_development_ids": [
+      165
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0018",
+    "used_development_ids": [
+      257
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0019",
+    "used_development_ids": [
+      259
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0022",
+    "used_development_ids": [
+      266
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "living_room_0032",
+    "used_development_ids": [
+      1222
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0033",
+    "used_development_ids": [
+      1224
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0035",
+    "used_development_ids": [
+      1232
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0037",
+    "used_development_ids": [
+      1237
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0038",
+    "used_development_ids": [
+      1239
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0039",
+    "used_development_ids": [
+      1241
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0040",
+    "used_development_ids": [
+      1245
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0042",
+    "used_development_ids": [
+      1251
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0046",
+    "used_development_ids": [
+      1268
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "living_room_0047",
+    "used_development_ids": [
+      1273
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0050",
+    "used_development_ids": [
+      1284
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0055",
+    "used_development_ids": [
+      1296
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "living_room_0058",
+    "used_development_ids": [
+      1301
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0062",
+    "used_development_ids": [
+      1311
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0067",
+    "used_development_ids": [
+      1316
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "living_room_0068",
+    "used_development_ids": [
+      1318
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0069",
+    "used_development_ids": [
+      1322
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0070",
+    "used_development_ids": [
+      1325
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0071",
+    "used_development_ids": [
+      1328
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0082",
+    "used_development_ids": [
+      585
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "living_room_0083",
+    "used_development_ids": [
+      588,
+      590
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "living_room_0085",
+    "used_development_ids": [
+      595
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "living_room_0086",
+    "used_development_ids": [
+      602
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "office_0000",
+    "used_development_ids": [
+      213
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "office_0003",
+    "used_development_ids": [
+      4
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "office_0004",
+    "used_development_ids": [
+      7,
+      8
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "office_0006",
+    "used_development_ids": [
+      10
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "office_0009",
+    "used_development_ids": [
+      20
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "office_0011",
+    "used_development_ids": [
+      24
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "office_0018",
+    "used_development_ids": [
+      608
+    ],
+    "total_development_ids": 1
+  },
+  {
+    "scene": "office_0019",
+    "used_development_ids": [
+      611
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "office_0021",
+    "used_development_ids": [
+      616
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "office_0023",
+    "used_development_ids": [
+      622
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "office_0024",
+    "used_development_ids": [
+      625
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "office_0025",
+    "used_development_ids": [
+      629
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "office_0026",
+    "used_development_ids": [
+      631
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "office_kitchen_0003",
+    "used_development_ids": [
+      415
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "playroom_0002",
+    "used_development_ids": [
+      420
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "playroom_0003",
+    "used_development_ids": [
+      421
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "playroom_0004",
+    "used_development_ids": [
+      426
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "playroom_0006",
+    "used_development_ids": [
+      439
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "reception_room_0001",
+    "used_development_ids": [
+      457
+    ],
+    "total_development_ids": 6
+  },
+  {
+    "scene": "reception_room_0002",
+    "used_development_ids": [
+      461
+    ],
+    "total_development_ids": 4
+  },
+  {
+    "scene": "reception_room_0004",
+    "used_development_ids": [
+      467
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "student_lounge_0001",
+    "used_development_ids": [
+      640
+    ],
+    "total_development_ids": 5
+  },
+  {
+    "scene": "study_0004",
+    "used_development_ids": [
+      483
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "study_0006",
+    "used_development_ids": [
+      488
+    ],
+    "total_development_ids": 3
+  },
+  {
+    "scene": "study_0008",
+    "used_development_ids": [
+      647
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "study_room_0004",
+    "used_development_ids": [
+      274
+    ],
+    "total_development_ids": 2
+  },
+  {
+    "scene": "study_room_0005",
+    "used_development_ids": [
+      277
+    ],
+    "total_development_ids": 3
+  }
+]

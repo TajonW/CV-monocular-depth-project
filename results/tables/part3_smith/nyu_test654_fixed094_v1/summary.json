@@ -1,0 +1,51 @@
+{
+  "images": 654,
+  "valid_pixels": 156018240,
+  "scales": {
+    "baseline": 1.0,
+    "calibrated": 0.94
+  },
+  "baseline": {
+    "absrel": 0.11460864325564823,
+    "rmse": 0.3989488139619454,
+    "delta1": 0.8921032438258502
+  },
+  "calibrated": {
+    "absrel": 0.10160134269696129,
+    "rmse": 0.3957128127049189,
+    "delta1": 0.8967154225044456
+  },
+  "absrel_delta": {
+    "mean": -0.013007300558686949,
+    "median": -0.019202674896359608,
+    "wins": 389,
+    "losses": 265,
+    "ties": 0
+  },
+  "legacy_baseline_max_absolute_per_image_difference": {
+    "absrel": 0.0,
+    "rmse": 0.0,
+    "delta1": 0.0
+  },
+  "gt_endpoint_pixels_in_crop": {
+    "lower": 0,
+    "upper": 0
+  },
+  "scene": {
+    "count": 215,
+    "scene_equal_absrel_delta": {
+      "mean": -0.014237931849881192,
+      "median": -0.018325661171081253,
+      "wins": 135,
+      "losses": 80,
+      "ties": 0
+    },
+    "paired_scene_bootstrap_95": [
+      -0.017589359261142745,
+      -0.008435706436370106
+    ],
+    "top_five_share_of_gross_scene_improvement": 0.07426102427215063
+  },
+  "model_inferences": 0,
+  "seconds": 31.578419600002235
+}

@@ -1,0 +1,34 @@
+{
+  "cv_reused": 240,
+  "final_reused": [],
+  "final": {
+    "images": 30,
+    "reused": 0,
+    "newly_inferred": 30,
+    "inference_seconds": 59.27159919999758,
+    "mean_inference_seconds": 1.9757199733332527,
+    "model_load_seconds": 10.917781200001627,
+    "warmup_seconds": 2.138097300001391,
+    "cache_stage_seconds": 76.59306850000212
+  },
+  "model": {
+    "model": "lpiccinelli/unidepth-v2-vits14",
+    "model_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "upstream_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "device": "CPU",
+    "precision": "float32",
+    "weight_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
+    "config_sha256": "ecc1f898690debe387d10329cca5d9d66a0a447ce83c3a2a7ae3673c7ce43cfe",
+    "cpu_threads": 4,
+    "versions": {
+      "torch": "2.6.0+cpu",
+      "torchvision": "0.21.0+cpu",
+      "numpy": "2.2.6",
+      "h5py": "3.14.0",
+      "scipy": "1.15.3",
+      "psutil": "7.1.3",
+      "huggingface-hub": "0.34.4"
+    }
+  },
+  "elapsed_seconds": 78.42720060000283
+}

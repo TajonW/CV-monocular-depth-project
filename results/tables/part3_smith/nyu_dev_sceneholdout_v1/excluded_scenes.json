@@ -1,0 +1,1314 @@
+{
+  "basement_0001": {
+    "labeled_scenes": [
+      "basement_0001"
+    ],
+    "raw_capture_families": [
+      "basement_0001"
+    ],
+    "previous_tune_ids": [
+      496
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 7
+  },
+  "bathroom_0013": {
+    "labeled_scenes": [
+      "bathroom_0013"
+    ],
+    "raw_capture_families": [
+      "bathroom_0013"
+    ],
+    "previous_tune_ids": [
+      659
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bathroom_0019": {
+    "labeled_scenes": [
+      "bathroom_0019"
+    ],
+    "raw_capture_families": [
+      "bathroom_0019"
+    ],
+    "previous_tune_ids": [
+      675
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bathroom_0034": {
+    "labeled_scenes": [
+      "bathroom_0034"
+    ],
+    "raw_capture_families": [
+      "bathroom_0034"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      702
+    ],
+    "excluded_development_images": 3
+  },
+  "bathroom_0039": {
+    "labeled_scenes": [
+      "bathroom_0039"
+    ],
+    "raw_capture_families": [
+      "bathroom_0039"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      716
+    ],
+    "excluded_development_images": 3
+  },
+  "bathroom_0051": {
+    "labeled_scenes": [
+      "bathroom_0051"
+    ],
+    "raw_capture_families": [
+      "bathroom_0051"
+    ],
+    "previous_tune_ids": [
+      740
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "bathroom_0056": {
+    "labeled_scenes": [
+      "bathroom_0056"
+    ],
+    "raw_capture_families": [
+      "bathroom_0056"
+    ],
+    "previous_tune_ids": [
+      504
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "bedroom_0004": {
+    "labeled_scenes": [
+      "bedroom_0004"
+    ],
+    "raw_capture_families": [
+      "bedroom_0004"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      177
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0014": {
+    "labeled_scenes": [
+      "bedroom_0014"
+    ],
+    "raw_capture_families": [
+      "bedroom_0014"
+    ],
+    "previous_tune_ids": [
+      65
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "bedroom_0016": {
+    "labeled_scenes": [
+      "bedroom_0016"
+    ],
+    "raw_capture_families": [
+      "bedroom_0016"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      70
+    ],
+    "excluded_development_images": 5
+  },
+  "bedroom_0017": {
+    "labeled_scenes": [
+      "bedroom_0017"
+    ],
+    "raw_capture_families": [
+      "bedroom_0017"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      73,
+      75
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0020": {
+    "labeled_scenes": [
+      "bedroom_0020"
+    ],
+    "raw_capture_families": [
+      "bedroom_0020"
+    ],
+    "previous_tune_ids": [
+      217
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bedroom_0026": {
+    "labeled_scenes": [
+      "bedroom_0026"
+    ],
+    "raw_capture_families": [
+      "bedroom_0026"
+    ],
+    "previous_tune_ids": [
+      915
+    ],
+    "previous_validation_ids": [
+      913
+    ],
+    "excluded_development_images": 4
+  },
+  "bedroom_0041": {
+    "labeled_scenes": [
+      "bedroom_0041"
+    ],
+    "raw_capture_families": [
+      "bedroom_0041"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      955
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0042": {
+    "labeled_scenes": [
+      "bedroom_0042"
+    ],
+    "raw_capture_families": [
+      "bedroom_0042"
+    ],
+    "previous_tune_ids": [
+      958
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 1
+  },
+  "bedroom_0051": {
+    "labeled_scenes": [
+      "bedroom_0051"
+    ],
+    "raw_capture_families": [
+      "bedroom_0051"
+    ],
+    "previous_tune_ids": [
+      984
+    ],
+    "previous_validation_ids": [
+      982
+    ],
+    "excluded_development_images": 5
+  },
+  "bedroom_0060": {
+    "labeled_scenes": [
+      "bedroom_0060"
+    ],
+    "raw_capture_families": [
+      "bedroom_0060"
+    ],
+    "previous_tune_ids": [
+      1008
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bedroom_0062": {
+    "labeled_scenes": [
+      "bedroom_0062"
+    ],
+    "raw_capture_families": [
+      "bedroom_0062"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1016
+    ],
+    "excluded_development_images": 5
+  },
+  "bedroom_0065": {
+    "labeled_scenes": [
+      "bedroom_0065"
+    ],
+    "raw_capture_families": [
+      "bedroom_0065"
+    ],
+    "previous_tune_ids": [
+      1025
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "bedroom_0066": {
+    "labeled_scenes": [
+      "bedroom_0066"
+    ],
+    "raw_capture_families": [
+      "bedroom_0066"
+    ],
+    "previous_tune_ids": [
+      1028
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bedroom_0067": {
+    "labeled_scenes": [
+      "bedroom_0067"
+    ],
+    "raw_capture_families": [
+      "bedroom_0067"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1029
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0069": {
+    "labeled_scenes": [
+      "bedroom_0069"
+    ],
+    "raw_capture_families": [
+      "bedroom_0069"
+    ],
+    "previous_tune_ids": [
+      1035
+    ],
+    "previous_validation_ids": [
+      1036,
+      1037
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0071": {
+    "labeled_scenes": [
+      "bedroom_0071"
+    ],
+    "raw_capture_families": [
+      "bedroom_0071"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1042
+    ],
+    "excluded_development_images": 4
+  },
+  "bedroom_0072": {
+    "labeled_scenes": [
+      "bedroom_0072"
+    ],
+    "raw_capture_families": [
+      "bedroom_0072"
+    ],
+    "previous_tune_ids": [
+      1044
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "bedroom_0074": {
+    "labeled_scenes": [
+      "bedroom_0074"
+    ],
+    "raw_capture_families": [
+      "bedroom_0074"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1051
+    ],
+    "excluded_development_images": 2
+  },
+  "bedroom_0080": {
+    "labeled_scenes": [
+      "bedroom_0080"
+    ],
+    "raw_capture_families": [
+      "bedroom_0080"
+    ],
+    "previous_tune_ids": [
+      1067
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "bedroom_0104": {
+    "labeled_scenes": [
+      "bedroom_0104"
+    ],
+    "raw_capture_families": [
+      "bedroom_0104"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1134
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0106": {
+    "labeled_scenes": [
+      "bedroom_0106"
+    ],
+    "raw_capture_families": [
+      "bedroom_0106"
+    ],
+    "previous_tune_ids": [
+      1138
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "bedroom_0113": {
+    "labeled_scenes": [
+      "bedroom_0113"
+    ],
+    "raw_capture_families": [
+      "bedroom_0113"
+    ],
+    "previous_tune_ids": [
+      1160
+    ],
+    "previous_validation_ids": [
+      1161
+    ],
+    "excluded_development_images": 3
+  },
+  "bedroom_0118": {
+    "labeled_scenes": [
+      "bedroom_0118"
+    ],
+    "raw_capture_families": [
+      "bedroom_0118"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1172
+    ],
+    "excluded_development_images": 2
+  },
+  "bedroom_0120": {
+    "labeled_scenes": [
+      "bedroom_0120"
+    ],
+    "raw_capture_families": [
+      "bedroom_0120"
+    ],
+    "previous_tune_ids": [
+      1177
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bedroom_0126": {
+    "labeled_scenes": [
+      "bedroom_0126"
+    ],
+    "raw_capture_families": [
+      "bedroom_0126"
+    ],
+    "previous_tune_ids": [
+      1191
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "bedroom_0130": {
+    "labeled_scenes": [
+      "bedroom_0130"
+    ],
+    "raw_capture_families": [
+      "bedroom_0130"
+    ],
+    "previous_tune_ids": [
+      1200
+    ],
+    "previous_validation_ids": [
+      1199
+    ],
+    "excluded_development_images": 2
+  },
+  "bedroom_0140": {
+    "labeled_scenes": [
+      "bedroom_0140"
+    ],
+    "raw_capture_families": [
+      "bedroom_0140"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      540,
+      542
+    ],
+    "excluded_development_images": 4
+  },
+  "bookstore_0000": {
+    "labeled_scenes": [
+      "bookstore_0000",
+      "bookstore_0002"
+    ],
+    "raw_capture_families": [
+      "bookstore_0001"
+    ],
+    "previous_tune_ids": [
+      102
+    ],
+    "previous_validation_ids": [
+      109
+    ],
+    "excluded_development_images": 25
+  },
+  "cafe_0001": {
+    "labeled_scenes": [
+      "cafe_0001"
+    ],
+    "raw_capture_families": [
+      "cafe_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      123
+    ],
+    "excluded_development_images": 5
+  },
+  "classroom_0003": {
+    "labeled_scenes": [
+      "classroom_0003"
+    ],
+    "raw_capture_families": [
+      "classroom_0003"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      287
+    ],
+    "excluded_development_images": 2
+  },
+  "classroom_0004": {
+    "labeled_scenes": [
+      "classroom_0004"
+    ],
+    "raw_capture_families": [
+      "classroom_0004"
+    ],
+    "previous_tune_ids": [
+      288
+    ],
+    "previous_validation_ids": [
+      289
+    ],
+    "excluded_development_images": 2
+  },
+  "classroom_0011": {
+    "labeled_scenes": [
+      "classroom_0011"
+    ],
+    "raw_capture_families": [
+      "classroom_0011"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      306
+    ],
+    "excluded_development_images": 2
+  },
+  "classroom_0018": {
+    "labeled_scenes": [
+      "classroom_0018"
+    ],
+    "raw_capture_families": [
+      "classroom_0018"
+    ],
+    "previous_tune_ids": [
+      318
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "computer_lab_0002": {
+    "labeled_scenes": [
+      "computer_lab_0002"
+    ],
+    "raw_capture_families": [
+      "computer_lab_0002"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      338
+    ],
+    "excluded_development_images": 3
+  },
+  "conference_room_0001": {
+    "labeled_scenes": [
+      "conference_room_0001"
+    ],
+    "raw_capture_families": [
+      "conference_room_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      340
+    ],
+    "excluded_development_images": 3
+  },
+  "dinette_0001": {
+    "labeled_scenes": [
+      "dinette_0001"
+    ],
+    "raw_capture_families": [
+      "dinette_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      344
+    ],
+    "excluded_development_images": 4
+  },
+  "dining_room_0004": {
+    "labeled_scenes": [
+      "dining_room_0004"
+    ],
+    "raw_capture_families": [
+      "dining_room_0004"
+    ],
+    "previous_tune_ids": [
+      1350
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "dining_room_0007": {
+    "labeled_scenes": [
+      "dining_room_0007"
+    ],
+    "raw_capture_families": [
+      "dining_room_0007"
+    ],
+    "previous_tune_ids": [
+      1358,
+      1360
+    ],
+    "previous_validation_ids": [
+      1357
+    ],
+    "excluded_development_images": 4
+  },
+  "dining_room_0008": {
+    "labeled_scenes": [
+      "dining_room_0008"
+    ],
+    "raw_capture_families": [
+      "dining_room_0008"
+    ],
+    "previous_tune_ids": [
+      1362
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "dining_room_0012": {
+    "labeled_scenes": [
+      "dining_room_0012"
+    ],
+    "raw_capture_families": [
+      "dining_room_0012"
+    ],
+    "previous_tune_ids": [
+      1370
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "dining_room_0013": {
+    "labeled_scenes": [
+      "dining_room_0013"
+    ],
+    "raw_capture_families": [
+      "dining_room_0013"
+    ],
+    "previous_tune_ids": [
+      1375
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "dining_room_0023": {
+    "labeled_scenes": [
+      "dining_room_0023"
+    ],
+    "raw_capture_families": [
+      "dining_room_0023"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1402
+    ],
+    "excluded_development_images": 2
+  },
+  "dining_room_0029": {
+    "labeled_scenes": [
+      "dining_room_0029"
+    ],
+    "raw_capture_families": [
+      "dining_room_0029"
+    ],
+    "previous_tune_ids": [
+      1419
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "dining_room_0031": {
+    "labeled_scenes": [
+      "dining_room_0031"
+    ],
+    "raw_capture_families": [
+      "dining_room_0031"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1426
+    ],
+    "excluded_development_images": 5
+  },
+  "furniture_store_0002": {
+    "labeled_scenes": [
+      "furniture_store_0002"
+    ],
+    "raw_capture_families": [
+      "furniture_store_0002"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      240
+    ],
+    "excluded_development_images": 11
+  },
+  "indoor_balcony_0001": {
+    "labeled_scenes": [
+      "indoor_balcony_0001"
+    ],
+    "raw_capture_families": [
+      "indoor_balcony_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      404
+    ],
+    "excluded_development_images": 2
+  },
+  "kitchen_0003": {
+    "labeled_scenes": [
+      "kitchen_0003"
+    ],
+    "raw_capture_families": [
+      "kitchen_0003"
+    ],
+    "previous_tune_ids": [
+      205
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "kitchen_0006": {
+    "labeled_scenes": [
+      "kitchen_0006"
+    ],
+    "raw_capture_families": [
+      "kitchen_0006"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      130
+    ],
+    "excluded_development_images": 1
+  },
+  "kitchen_0008": {
+    "labeled_scenes": [
+      "kitchen_0008"
+    ],
+    "raw_capture_families": [
+      "kitchen_0008"
+    ],
+    "previous_tune_ids": [
+      135
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "kitchen_0010": {
+    "labeled_scenes": [
+      "kitchen_0010"
+    ],
+    "raw_capture_families": [
+      "kitchen_0010"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      141
+    ],
+    "excluded_development_images": 4
+  },
+  "kitchen_0016": {
+    "labeled_scenes": [
+      "kitchen_0016"
+    ],
+    "raw_capture_families": [
+      "kitchen_0016"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      251
+    ],
+    "excluded_development_images": 2
+  },
+  "kitchen_0017": {
+    "labeled_scenes": [
+      "kitchen_0017"
+    ],
+    "raw_capture_families": [
+      "kitchen_0017"
+    ],
+    "previous_tune_ids": [
+      253
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "kitchen_0019": {
+    "labeled_scenes": [
+      "kitchen_0019"
+    ],
+    "raw_capture_families": [
+      "kitchen_0019"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      753
+    ],
+    "excluded_development_images": 14
+  },
+  "kitchen_0028": {
+    "labeled_scenes": [
+      "kitchen_0028"
+    ],
+    "raw_capture_families": [
+      "kitchen_0028"
+    ],
+    "previous_tune_ids": [
+      793
+    ],
+    "previous_validation_ids": [
+      791
+    ],
+    "excluded_development_images": 7
+  },
+  "kitchen_0031": {
+    "labeled_scenes": [
+      "kitchen_0031"
+    ],
+    "raw_capture_families": [
+      "kitchen_0031"
+    ],
+    "previous_tune_ids": [
+      808
+    ],
+    "previous_validation_ids": [
+      807
+    ],
+    "excluded_development_images": 5
+  },
+  "kitchen_0033": {
+    "labeled_scenes": [
+      "kitchen_0033"
+    ],
+    "raw_capture_families": [
+      "kitchen_0033"
+    ],
+    "previous_tune_ids": [
+      819,
+      820
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 6
+  },
+  "kitchen_0035": {
+    "labeled_scenes": [
+      "kitchen_0035"
+    ],
+    "raw_capture_families": [
+      "kitchen_0035"
+    ],
+    "previous_tune_ids": [
+      824,
+      829
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 6
+  },
+  "kitchen_0041": {
+    "labeled_scenes": [
+      "kitchen_0041"
+    ],
+    "raw_capture_families": [
+      "kitchen_0041"
+    ],
+    "previous_tune_ids": [
+      847
+    ],
+    "previous_validation_ids": [
+      849
+    ],
+    "excluded_development_images": 3
+  },
+  "kitchen_0043": {
+    "labeled_scenes": [
+      "kitchen_0043"
+    ],
+    "raw_capture_families": [
+      "kitchen_0043"
+    ],
+    "previous_tune_ids": [
+      853,
+      855
+    ],
+    "previous_validation_ids": [
+      854
+    ],
+    "excluded_development_images": 4
+  },
+  "kitchen_0045": {
+    "labeled_scenes": [
+      "kitchen_0045"
+    ],
+    "raw_capture_families": [
+      "kitchen_0045"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      865
+    ],
+    "excluded_development_images": 6
+  },
+  "kitchen_0047": {
+    "labeled_scenes": [
+      "kitchen_0047"
+    ],
+    "raw_capture_families": [
+      "kitchen_0047"
+    ],
+    "previous_tune_ids": [
+      873
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "kitchen_0050": {
+    "labeled_scenes": [
+      "kitchen_0050"
+    ],
+    "raw_capture_families": [
+      "kitchen_0050"
+    ],
+    "previous_tune_ids": [
+      885
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "kitchen_0053": {
+    "labeled_scenes": [
+      "kitchen_0053"
+    ],
+    "raw_capture_families": [
+      "kitchen_0053"
+    ],
+    "previous_tune_ids": [
+      902
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 6
+  },
+  "kitchen_0060": {
+    "labeled_scenes": [
+      "kitchen_0060"
+    ],
+    "raw_capture_families": [
+      "kitchen_0060"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      578
+    ],
+    "excluded_development_images": 4
+  },
+  "laundry_room_0001": {
+    "labeled_scenes": [
+      "laundry_room_0001"
+    ],
+    "raw_capture_families": [
+      "laundry_room_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      405,
+      407
+    ],
+    "excluded_development_images": 3
+  },
+  "living_room_0000": {
+    "labeled_scenes": [
+      "living_room_0000"
+    ],
+    "raw_capture_families": [
+      "bedroom_0010"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      55
+    ],
+    "excluded_development_images": 6
+  },
+  "living_room_0004": {
+    "labeled_scenes": [
+      "living_room_0004"
+    ],
+    "raw_capture_families": [
+      "living_room_0004"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      146
+    ],
+    "excluded_development_images": 5
+  },
+  "living_room_0010": {
+    "labeled_scenes": [
+      "living_room_0010"
+    ],
+    "raw_capture_families": [
+      "living_room_0010"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      158
+    ],
+    "excluded_development_images": 4
+  },
+  "living_room_0011": {
+    "labeled_scenes": [
+      "living_room_0011"
+    ],
+    "raw_capture_families": [
+      "living_room_0011"
+    ],
+    "previous_tune_ids": [
+      161
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "living_room_0022": {
+    "labeled_scenes": [
+      "living_room_0022"
+    ],
+    "raw_capture_families": [
+      "living_room_0022"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      266
+    ],
+    "excluded_development_images": 6
+  },
+  "living_room_0033": {
+    "labeled_scenes": [
+      "living_room_0033"
+    ],
+    "raw_capture_families": [
+      "living_room_0033"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1224
+    ],
+    "excluded_development_images": 2
+  },
+  "living_room_0039": {
+    "labeled_scenes": [
+      "living_room_0039"
+    ],
+    "raw_capture_families": [
+      "living_room_0039"
+    ],
+    "previous_tune_ids": [
+      1241
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "living_room_0042": {
+    "labeled_scenes": [
+      "living_room_0042"
+    ],
+    "raw_capture_families": [
+      "living_room_0042"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      1251
+    ],
+    "excluded_development_images": 3
+  },
+  "living_room_0047": {
+    "labeled_scenes": [
+      "living_room_0047"
+    ],
+    "raw_capture_families": [
+      "living_room_0047"
+    ],
+    "previous_tune_ids": [
+      1273
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "living_room_0055": {
+    "labeled_scenes": [
+      "living_room_0055"
+    ],
+    "raw_capture_families": [
+      "living_room_0055"
+    ],
+    "previous_tune_ids": [
+      1296
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 1
+  },
+  "living_room_0068": {
+    "labeled_scenes": [
+      "living_room_0068"
+    ],
+    "raw_capture_families": [
+      "living_room_0068"
+    ],
+    "previous_tune_ids": [
+      1318
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 3
+  },
+  "living_room_0069": {
+    "labeled_scenes": [
+      "living_room_0069"
+    ],
+    "raw_capture_families": [
+      "living_room_0069"
+    ],
+    "previous_tune_ids": [
+      1322
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "living_room_0071": {
+    "labeled_scenes": [
+      "living_room_0071"
+    ],
+    "raw_capture_families": [
+      "living_room_0071"
+    ],
+    "previous_tune_ids": [
+      1328
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "living_room_0083": {
+    "labeled_scenes": [
+      "living_room_0083"
+    ],
+    "raw_capture_families": [
+      "living_room_0083"
+    ],
+    "previous_tune_ids": [
+      588
+    ],
+    "previous_validation_ids": [
+      590
+    ],
+    "excluded_development_images": 3
+  },
+  "living_room_0086": {
+    "labeled_scenes": [
+      "living_room_0086"
+    ],
+    "raw_capture_families": [
+      "living_room_0086"
+    ],
+    "previous_tune_ids": [
+      602
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 6
+  },
+  "office_0000": {
+    "labeled_scenes": [
+      "office_0000"
+    ],
+    "raw_capture_families": [
+      "nyu_office_0",
+      "nyu_office_1"
+    ],
+    "previous_tune_ids": [
+      213
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 4
+  },
+  "office_0004": {
+    "labeled_scenes": [
+      "office_0004"
+    ],
+    "raw_capture_families": [
+      "office_0004"
+    ],
+    "previous_tune_ids": [
+      7
+    ],
+    "previous_validation_ids": [
+      8
+    ],
+    "excluded_development_images": 4
+  },
+  "office_0011": {
+    "labeled_scenes": [
+      "office_0011"
+    ],
+    "raw_capture_families": [
+      "office_0011"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      24
+    ],
+    "excluded_development_images": 4
+  },
+  "office_0025": {
+    "labeled_scenes": [
+      "office_0025"
+    ],
+    "raw_capture_families": [
+      "office_0025"
+    ],
+    "previous_tune_ids": [
+      629
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 2
+  },
+  "playroom_0002": {
+    "labeled_scenes": [
+      "playroom_0002"
+    ],
+    "raw_capture_families": [
+      "playroom_0002"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      420
+    ],
+    "excluded_development_images": 3
+  },
+  "playroom_0003": {
+    "labeled_scenes": [
+      "playroom_0003"
+    ],
+    "raw_capture_families": [
+      "playroom_0003"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      421
+    ],
+    "excluded_development_images": 5
+  },
+  "playroom_0004": {
+    "labeled_scenes": [
+      "playroom_0004"
+    ],
+    "raw_capture_families": [
+      "playroom_0004"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      426
+    ],
+    "excluded_development_images": 4
+  },
+  "playroom_0006": {
+    "labeled_scenes": [
+      "playroom_0006"
+    ],
+    "raw_capture_families": [
+      "playroom_0006"
+    ],
+    "previous_tune_ids": [
+      439
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 5
+  },
+  "reception_room_0001": {
+    "labeled_scenes": [
+      "reception_room_0001"
+    ],
+    "raw_capture_families": [
+      "reception_room_0001"
+    ],
+    "previous_tune_ids": [
+      457
+    ],
+    "previous_validation_ids": [],
+    "excluded_development_images": 6
+  },
+  "student_lounge_0001": {
+    "labeled_scenes": [
+      "student_lounge_0001"
+    ],
+    "raw_capture_families": [
+      "student_lounge_0001"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      640
+    ],
+    "excluded_development_images": 5
+  },
+  "study_0006": {
+    "labeled_scenes": [
+      "study_0006"
+    ],
+    "raw_capture_families": [
+      "study_0006"
+    ],
+    "previous_tune_ids": [],
+    "previous_validation_ids": [
+      488
+    ],
+    "excluded_development_images": 3
+  }
+}

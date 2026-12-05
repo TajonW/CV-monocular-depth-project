@@ -1,0 +1,95 @@
+{
+  "methods": {
+    "raw": {
+      "images": 30,
+      "scenes": 30,
+      "absrel": 0.12129594747387885,
+      "rmse": 0.4027390691996565,
+      "delta1": 0.8528614744019674,
+      "comparisons": {
+        "fixed": {
+          "mean": 0.02803561029902882,
+          "median": 0.04183816893509125,
+          "wins": 10,
+          "losses": 20,
+          "ties": 0,
+          "loss_mean": 0.05076004017955576,
+          "loss_p95": 0.07528315142760736,
+          "loss_max": 0.07664198095964306,
+          "scene_interval_95": [
+            0.015306038473402844,
+            0.040512273904905784
+          ],
+          "scene_wins": 10,
+          "scene_losses": 20
+        },
+        "raw": {
+          "mean": 0.0,
+          "median": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 30,
+          "loss_mean": 0.0,
+          "loss_p95": 0.0,
+          "loss_max": 0.0,
+          "scene_interval_95": [
+            0.0,
+            0.0
+          ],
+          "scene_wins": 0,
+          "scene_losses": 0
+        }
+      },
+      "fold_deltas_vs_fixed": {
+        "": 0.02803561029902882
+      }
+    },
+    "fixed094": {
+      "images": 30,
+      "scenes": 30,
+      "absrel": 0.09326033717485004,
+      "rmse": 0.362249544236254,
+      "delta1": 0.9220816566063045,
+      "comparisons": {
+        "fixed": {
+          "mean": 0.0,
+          "median": 0.0,
+          "wins": 0,
+          "losses": 0,
+          "ties": 30,
+          "loss_mean": 0.0,
+          "loss_p95": 0.0,
+          "loss_max": 0.0,
+          "scene_interval_95": [
+            0.0,
+            0.0
+          ],
+          "scene_wins": 0,
+          "scene_losses": 0
+        },
+        "raw": {
+          "mean": -0.02803561029902882,
+          "median": -0.04183816893509125,
+          "wins": 20,
+          "losses": 10,
+          "ties": 0,
+          "loss_mean": 0.01741324946202506,
+          "loss_p95": 0.030336015103494655,
+          "loss_max": 0.03223248017189641,
+          "scene_interval_95": [
+            -0.0405122739049058,
+            -0.015306038473402844
+          ],
+          "scene_wins": 20,
+          "scene_losses": 10
+        }
+      },
+      "fold_deltas_vs_fixed": {
+        "": 0.0
+      }
+    }
+  },
+  "selection_guards": {},
+  "recommended": "fixed094",
+  "seconds": 1.1927767000015592
+}
