@@ -1,0 +1,39 @@
+{
+  "arms": {
+    "cpu_raw": 1.0,
+    "cpu_094": 0.94,
+    "cuda_raw": 1.0,
+    "cuda_094": 0.94
+  },
+  "prediction_only_transform": "FP64 multiply then same score-time clip",
+  "gt": "NYU filled depths, HDF5 [MATLAB ID - 1].T",
+  "crop": [
+    45,
+    471,
+    41,
+    601
+  ],
+  "truth_mask": "finite and strict",
+  "clip_m": [
+    0.001,
+    10.0
+  ],
+  "aggregate": "equal-weight per-image means",
+  "paired_change": "s=.94 minus raw; contrast = CUDA change minus CPU change",
+  "tie_absrel": 1e-12,
+  "bootstrap": {
+    "seed": 3211,
+    "draws": 10000,
+    "confidence": 0.95,
+    "unit": "paired capture scene",
+    "statistic": "image-equal mean of resampled scene clusters",
+    "rng": "NumPy PCG64; uniform scene draws; identical indices for all three changes"
+  },
+  "regression_tail": "95th percentile over positive (regressed) image AbsRel changes only",
+  "frozen_utc": "2026-12-05T09:44:21.335579+00:00",
+  "pairs_sha256": "9f7faa4c63968a497e498d7fa78dff12487a0807a1804a709a84b0ddc85d8875",
+  "archive_sha256": "02fe06d6201606baf6fa1cebfa84a367d9a90863e26779c89e85bdda719001ad",
+  "archived_cpu_scores_sha256": "ddd5dee61ff3c51077b7a2b8944d9283f3e1ce72c6b8e76b3c780be30e4ddfbb",
+  "source_head": "c1cb101f0c473ca8726a197ffe02834ae282c9fe",
+  "preparation_s": 12.399814500007778
+}

@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "scope": "Independent CSV and decision recomputation",
+  "previous_baseline_rows": 720,
+  "cv": {
+    "images": 240,
+    "score_rows": 1680,
+    "paired_rows": 504,
+    "scene_groups_recomputed": 15696,
+    "exported_scene_rows_checked": 0
+  },
+  "distance": {
+    "distance_rows": 4856,
+    "distance_summary_rows": 168,
+    "curve_trigger": true
+  },
+  "holdout": {
+    "images": 0
+  },
+  "selected": null,
+  "scene_exclusion_verified": true
+}

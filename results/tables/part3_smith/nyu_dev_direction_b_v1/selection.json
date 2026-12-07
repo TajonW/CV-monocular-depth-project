@@ -1,0 +1,31 @@
+{
+  "eligible": [],
+  "guards": {
+    "switch": {
+      "mean_vs_fixed094": false,
+      "interval_vs_fixed094": false,
+      "folds_vs_fixed094": false,
+      "mean_vs_fixed097": true,
+      "interval_vs_fixed097": true,
+      "folds_vs_fixed097": true,
+      "rmse": true,
+      "delta1": true,
+      "fewer_raw_losses": false,
+      "raw_tail": true
+    },
+    "curve": {
+      "mean_vs_fixed094": true,
+      "interval_vs_fixed094": false,
+      "folds_vs_fixed094": true,
+      "mean_vs_fixed097": true,
+      "interval_vs_fixed097": true,
+      "folds_vs_fixed097": true,
+      "rmse": true,
+      "delta1": true,
+      "fewer_raw_losses": true,
+      "raw_tail": false
+    }
+  },
+  "winner": null,
+  "fit": null
+}

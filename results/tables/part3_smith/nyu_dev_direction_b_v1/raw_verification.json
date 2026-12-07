@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "cv_maps": 240,
+  "whole_rows": 1200,
+  "distance_rows": 4856,
+  "max_abs_discrepancy": 1.1102230246251565e-16,
+  "source_hashes_match": true,
+  "raw_interpolation_verified": true
+}

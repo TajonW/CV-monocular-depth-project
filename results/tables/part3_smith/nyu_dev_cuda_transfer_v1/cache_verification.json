@@ -1,0 +1,151 @@
+{
+  "asset_hashes": {
+    "splits_sha256": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee",
+    "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa"
+  },
+  "repository_source_commit": "bb4af49e9dff285e068d73272f65aef55434cec7",
+  "repository_source_hashes": {
+    "src/metric/engine.py": "7c8f32197bce147148ee6bb1d28ab30913bce903d063af3e79367687ea1f4e83",
+    "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a",
+    "src/improvement/cache_direction_c.py": "fcb9ae041da539d7752d8abf22cefd6786371fcf15f75f6a4b74fa820ec59a15",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950"
+  },
+  "cpu_matching_fields": {
+    "model": "lpiccinelli/unidepth-v2-vits14",
+    "model_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "upstream_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "weight_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
+    "config_sha256": "ecc1f898690debe387d10329cca5d9d66a0a447ce83c3a2a7ae3673c7ce43cfe",
+    "device": "CPU",
+    "precision": "float32",
+    "cpu_threads": 4
+  },
+  "cpu_record_sha256": "9a21542aac24274514262b1103a8ccb8381ae84af6e3c4796c187fbf1630fa8d",
+  "cuda_configuration_record": {
+    "selection": {
+      "count": 120,
+      "source_repository": "https://github.com/TajonW/CV-monocular-depth-project",
+      "source_branch": "part3/smith-followup",
+      "source_commit": "c1cb101f0c473ca8726a197ffe02834ae282c9fe",
+      "source_path": "results/tables/part3_smith/nyu_dev_sceneholdout_v1/sample.csv",
+      "sample_sha256": "ebd0e396177c9412c3633a2441aa2fa9ed3eb6a70e2aeb6975d8478336325eaa",
+      "matching_key": "matlab_id",
+      "matlab_id_base": 1,
+      "cache_filename_index_base": 0,
+      "official_development_images": 795,
+      "missing_ids": [],
+      "overlap_with_official_test": 0
+    },
+    "model": {
+      "id": "lpiccinelli/unidepth-v2-vits14",
+      "checkpoint_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+      "weights_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
+      "config_sha256": "ecc1f898690debe387d10329cca5d9d66a0a447ce83c3a2a7ae3673c7ce43cfe",
+      "upstream_repository": "https://github.com/lpiccinelli-eth/UniDepth",
+      "upstream_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+      "matches_cpu_fp32_run_weights_config_and_upstream_commit": true
+    },
+    "project_sources": {
+      "published_commit_with_matching_files": "bb4af49e9dff285e068d73272f65aef55434cec7",
+      "sha256": {
+        "src/metric/engine.py": "7c8f32197bce147148ee6bb1d28ab30913bce903d063af3e79367687ea1f4e83",
+        "src/metric/data.py": "cacdf39ce28a874ec3bcc9973a5d7c86e5781c559bf2b6f7eb9df8c165eb4e2a",
+        "src/improvement/cache_direction_c.py": "fcb9ae041da539d7752d8abf22cefd6786371fcf15f75f6a4b74fa820ec59a15",
+        "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950"
+      }
+    },
+    "inference": {
+      "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+      "torch": "2.7.1+cu126",
+      "opencv": "5.0.0",
+      "precision": "Unmodified official infer CUDA FP16 autocast, FP32 weights; float32 raw depths saved in meters",
+      "weights_dtype": "float32",
+      "cuda_autocast": "float16",
+      "tf32_matmul": false,
+      "tf32_cudnn": false,
+      "eval_mode": true,
+      "default_resolution_level": true,
+      "camera_argument": null,
+      "rgb_input": {
+        "shape_hwc": [
+          480,
+          640,
+          3
+        ],
+        "dtype": "uint8",
+        "order": "RGB",
+        "nyu_hdf5_to_hwc": [
+          2,
+          1,
+          0
+        ],
+        "divide_by": 255.0,
+        "imagenet_mean": [
+          0.485,
+          0.456,
+          0.406
+        ],
+        "imagenet_std": [
+          0.229,
+          0.224,
+          0.225
+        ],
+        "padding_lrtb_for_nyu": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "resize": "bilinear, align_corners=False"
+      },
+      "network_shape_nchw": [
+        1,
+        3,
+        490,
+        644
+      ],
+      "official_output_resize": "bilinear to 480x640, align_corners=False",
+      "output_quantity": "camera Z depth",
+      "output_shape_hw": [
+        480,
+        640
+      ],
+      "output_dtype": "float32",
+      "output_unit": "m",
+      "evaluation_crop_applied": false,
+      "evaluation_clipping_applied": false,
+      "applied_scale": 1.0,
+      "refinement_applied": false
+    },
+    "source_cache": {
+      "path": "outputs/improvement/direction_c_dev795_v1",
+      "manifest_sha256": "c7ed57b93637e7da23f3a164e005feeb70a930d6089a894332c48f1a3b8971c7",
+      "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+      "splits_sha256": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee",
+      "mean_inference_ms_all_795": 25.981476226315976,
+      "peak_allocated_mib_all_795": 484.9580078125
+    },
+    "intended_evaluation": {
+      "baseline_scale": 1.0,
+      "candidate_scale": 0.94,
+      "order": "multiply raw predictions, then apply the same evaluation crop and clipping to both arms"
+    }
+  },
+  "provenance_scope": "ZIP array hashes, model config, local NYU assets, published source files and CPU provenance fields checked; CUDA upstream run manifest and weights are not shipped, execution, precision settings and absence of unrecorded transforms are attested by the producer rather than rerun",
+  "zip_sha256": "02fe06d6201606baf6fa1cebfa84a367d9a90863e26779c89e85bdda719001ad",
+  "zip_bytes": 122594974,
+  "archive_members": 126,
+  "crc_verified_members": 126,
+  "official_development_ids": 795,
+  "official_test_map_count": 0,
+  "source_sample_byte_identical_to_cpu": true,
+  "duplicate_ids": 0,
+  "invalid_scored_maps": 0,
+  "missing_or_unpaired_records": 0,
+  "cpu_holdout_count": 120,
+  "zip_declared_count": 120,
+  "paired_images": 120,
+  "paired_scenes": 120,
+  "overlap_tune_scenes": 0,
+  "overlap_previous_validation_scenes": 0
+}

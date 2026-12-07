@@ -1,0 +1,14 @@
+{
+  "cpu_max_per_image_difference": {
+    "absrel": 0.0,
+    "rmse": 0.0,
+    "delta1": 0.0
+  },
+  "identical_four_arm_valid_pixel_counts": true,
+  "image_count": 120,
+  "seconds": 12.523470499989344,
+  "matching_orientation_beats_flips": {
+    "horizontal": 120,
+    "vertical": 120
+  }
+}

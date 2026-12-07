@@ -1,0 +1,30 @@
+{
+  "passed": true,
+  "folds": {
+    "0": {
+      "support": true,
+      "contrast": -0.059945503767834724,
+      "scene_equal_contrast": -0.05438988173839278
+    },
+    "1": {
+      "support": true,
+      "contrast": -0.06991231862110853,
+      "scene_equal_contrast": -0.07169589857214169
+    },
+    "2": {
+      "support": true,
+      "contrast": -0.0849297812321878,
+      "scene_equal_contrast": -0.08503866769354682
+    },
+    "3": {
+      "support": true,
+      "contrast": -0.06431622634018566,
+      "scene_equal_contrast": -0.06803304613106118
+    },
+    "4": {
+      "support": true,
+      "contrast": -0.05759649409333875,
+      "scene_equal_contrast": -0.04346447960560647
+    }
+  }
+}

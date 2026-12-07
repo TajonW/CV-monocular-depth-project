@@ -2,6 +2,8 @@
 
 此快照供组内核对和讨论。表中的 CPU 尺度校准和四组开发对照是 Smith 的实验。Direction C 的局部灰度、学习式筛选和窄结构补全来自队友。当前共同起点为队友的 [f20407f](https://github.com/TajonW/CV-monocular-depth-project/commit/f20407f9daf2ffcc11674110a82c74958bf550b5)，其中包含原 Direction C 提交 [bb4af49](https://github.com/TajonW/CV-monocular-depth-project/commit/bb4af49e9dff285e068d73272f65aef55434cec7)。
 
+[Direction B 后续实验](part3_smith_direction_b_followup.md) 记录逐图开关、距离偏差、单调曲线、CPU/CUDA 同图迁移和半曲线补充。
+
 ## 一眼可读的结果
 
 | 实验 | 样本 | 主要结论 |
