@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "test_rows": 2616,
+  "saved_hybrid_metrics_recomputed": 654,
+  "gate_pixels_in_valid_test_crop": 6446605,
+  "same_mask_counts_across_arms": true,
+  "prior_reference_arrays_matched_during_evaluation": true,
+  "rgb_outside_gate_exact": true,
+  "frozen_config_identity_verified": true,
+  "illustrated_test_maps_recomputed_exactly": 3
+}

@@ -1,0 +1,53 @@
+{
+  "rule": "Sort strictly improving and strictly regressing groups separately by signed AbsRel change then MATLAB ID; select the upper middle row in each group.",
+  "cases": {
+    "improvement": {
+      "test_order": "259",
+      "index_zero_based": "633",
+      "prediction_file": "predictions/nyu_0633.npy",
+      "matlab_id": "634",
+      "scene_label": "office_0027",
+      "scene_type": "office",
+      "raw_capture_folder": "office_0027a",
+      "raw_capture_family": "office_0027",
+      "scene": "office_0027",
+      "baseline_absrel": 0.08005831270361964,
+      "baseline_rmse": 0.2944347877642772,
+      "baseline_delta1": 0.9892563715627096,
+      "baseline_valid_pixels": 238560,
+      "baseline_pred_clipped_low": 0,
+      "baseline_pred_clipped_high": 0,
+      "calibrated_absrel": 0.03232127493831707,
+      "calibrated_rmse": 0.17873437521454374,
+      "calibrated_delta1": 0.9924295774647888,
+      "calibrated_valid_pixels": 238560,
+      "calibrated_pred_clipped_low": 0,
+      "calibrated_pred_clipped_high": 0,
+      "absrel_delta": -0.047737037765302574
+    },
+    "regression": {
+      "test_order": "455",
+      "index_zero_based": "1091",
+      "prediction_file": "predictions/nyu_1091.npy",
+      "matlab_id": "1092",
+      "scene_label": "bedroom_0088",
+      "scene_type": "bedroom",
+      "raw_capture_folder": "bedroom_0088",
+      "raw_capture_family": "bedroom_0088",
+      "scene": "bedroom_0088",
+      "baseline_absrel": 0.08565147546207902,
+      "baseline_rmse": 0.23763412134637948,
+      "baseline_delta1": 0.8562541918175721,
+      "baseline_valid_pixels": 238560,
+      "baseline_pred_clipped_low": 0,
+      "baseline_pred_clipped_high": 0,
+      "calibrated_absrel": 0.12214486197238303,
+      "calibrated_rmse": 0.3383480356006365,
+      "calibrated_delta1": 0.81655348759222,
+      "calibrated_valid_pixels": 238560,
+      "calibrated_pred_clipped_low": 0,
+      "calibrated_pred_clipped_high": 0,
+      "absrel_delta": 0.03649338651030401
+    }
+  }
+}

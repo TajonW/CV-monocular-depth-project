@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+  "unchanged_outside_candidate_band": true,
+  "preserved_gray_reference_exactly": true,
+  "matched_original_metrics": true,
+  "saved_color_map_digests_verified": true,
+  "frozen_settings_verified": true
+}

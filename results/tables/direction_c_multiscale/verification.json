@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+  "frozen_settings_verified": true,
+  "gray_and_single_scale_reproduced_exactly": true,
+  "reference_texture_counts_reproduced": true,
+  "multiscale_gate_subset": true,
+  "outside_gate_exact": true,
+  "matched_update_mass_verified": true,
+  "saved_prediction_digests_verified": true
+}

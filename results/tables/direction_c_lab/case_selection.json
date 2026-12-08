@@ -1,0 +1,60 @@
+{
+  "chroma_edge": {
+    "matlab_index": 1432,
+    "official_test": true,
+    "figure": "nyu_1432_chroma_edge.png",
+    "profile_y_x_nx_ny": [
+      179.0,
+      188.0,
+      -0.16268154978752136,
+      -0.9866786003112793
+    ],
+    "reason": "Low-lightness, high-chroma true edge with lower profile AbsRel and midpoint error",
+    "delta_lightness": 1.2280693054199219,
+    "delta_chroma": 20.01443099975586,
+    "profile_absrel": {
+      "baseline": 0.12275081872940063,
+      "local_rgb": 0.24325239658355713,
+      "lab_l": 0.24223975837230682,
+      "lab_color": 0.12885037064552307
+    },
+    "midpoint_error_lab_l_px": 0.6685785055160522,
+    "midpoint_error_lab_color_px": 0.3998968005180359
+  },
+  "chroma_texture": {
+    "matlab_index": 88,
+    "official_test": true,
+    "figure": "nyu_0088_chroma_texture.png",
+    "profile_y_x_nx_ny": [
+      190.5,
+      271.0,
+      0.0,
+      1.0
+    ],
+    "reason": "Dense group of Lab-only new jumps on flat chromatic texture",
+    "lab_only_pairs_in_image": 54,
+    "pair_chroma_difference": 11.524282455444336,
+    "pair_depths": {
+      "baseline": [
+        2.360394239425659,
+        2.3104867935180664
+      ],
+      "local_rgb": [
+        3.036454916000366,
+        2.8118526935577393
+      ],
+      "lab_l": [
+        3.027822494506836,
+        2.8279306888580322
+      ],
+      "lab_color": [
+        2.7136707305908203,
+        2.4050660133361816
+      ]
+    },
+    "pair_ground_truth_m": [
+      1.5849535465240479,
+      1.5846614837646484
+    ]
+  }
+}

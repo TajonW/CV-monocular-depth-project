@@ -1,0 +1,156 @@
+{
+  "frozen_scale": 0.94,
+  "model": {
+    "model": "lpiccinelli/unidepth-v2-vits14",
+    "model_revision": "038c238f06c87b6c2f5b3749fd51fbf442b1f218",
+    "upstream_commit": "8d8cfe4c7ee15297099983607febf0d4f32eb3d6",
+    "weight_sha256": "93705cb3295dd7476b44911b8a55f5215bf74e8d5eccd27cecdb1b338270a648",
+    "config_sha256": "ecc1f898690debe387d10329cca5d9d66a0a447ce83c3a2a7ae3673c7ce43cfe",
+    "device": "CPU",
+    "precision": "float32",
+    "cpu_threads": 4,
+    "versions": {
+      "torch": "2.6.0+cpu",
+      "torchvision": "0.21.0+cpu",
+      "numpy": "2.2.6",
+      "h5py": "3.14.0",
+      "scipy": "1.15.3",
+      "psutil": "7.1.3",
+      "huggingface-hub": "0.34.4"
+    }
+  },
+  "matched_legacy_dev15_ids": [
+    4,
+    10,
+    20
+  ],
+  "matched_previous_run_ids": [],
+  "cache": {
+    "images": 120,
+    "reused": 3,
+    "newly_inferred": 117,
+    "inference_seconds": 253.95150569996622,
+    "mean_inference_seconds": 2.170525689743301,
+    "model_load_seconds": 7.218264900002396,
+    "warmup_seconds": 2.0335717999987537,
+    "cache_stage_seconds": 268.7159399999946
+  },
+  "validation": {
+    "images": 120,
+    "valid_pixels": 28627200,
+    "baseline": {
+      "absrel": 0.10921804214466746,
+      "rmse": 0.3581890526906091,
+      "delta1": 0.8977409247149564
+    },
+    "calibrated": {
+      "absrel": 0.0938192217914886,
+      "rmse": 0.3431116356456634,
+      "delta1": 0.9253109979320366
+    },
+    "absrel_delta": {
+      "mean": -0.01539882035317885,
+      "median": -0.026141045937094078,
+      "wins": 72,
+      "losses": 48,
+      "ties": 0
+    },
+    "seconds": 5.347816200010129
+  },
+  "by_scene": {
+    "scenes": 120,
+    "absrel_delta_mean": -0.01539882035317885,
+    "absrel_delta_median": -0.026141045937094078,
+    "wins": 72,
+    "losses": 48,
+    "ties": 0,
+    "paired_scene_bootstrap_95": [
+      -0.023083382350668095,
+      -0.007466080552023271
+    ],
+    "top_five_share_of_gross_scene_improvement": 0.1074308851200263,
+    "worst_scenes": [
+      {
+        "scene": "living_room_0062",
+        "images": 1,
+        "matlab_ids": "1311",
+        "baseline_absrel": 0.0622341318815742,
+        "baseline_rmse": 0.5448234223247044,
+        "baseline_delta1": 0.9616113346747149,
+        "calibrated_absrel": 0.11679631541471387,
+        "calibrated_rmse": 0.6841869083928461,
+        "calibrated_delta1": 0.8711812541918176,
+        "absrel_delta_mean": 0.05456218353313967,
+        "absrel_delta_median": 0.05456218353313967,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0
+      },
+      {
+        "scene": "bedroom_0076",
+        "images": 1,
+        "matlab_ids": "1056",
+        "baseline_absrel": 0.05212059154068498,
+        "baseline_rmse": 0.1626284980186489,
+        "baseline_delta1": 0.999492790073776,
+        "calibrated_absrel": 0.10666307516966594,
+        "calibrated_rmse": 0.28852844745868544,
+        "calibrated_delta1": 0.9898013078470825,
+        "absrel_delta_mean": 0.05454248362898097,
+        "absrel_delta_median": 0.05454248362898097,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0
+      },
+      {
+        "scene": "bedroom_0025",
+        "images": 1,
+        "matlab_ids": "909",
+        "baseline_absrel": 0.08927126210792782,
+        "baseline_rmse": 0.3670118454758059,
+        "baseline_delta1": 0.9993921864520456,
+        "calibrated_absrel": 0.1437228619051441,
+        "calibrated_rmse": 0.5483645495542141,
+        "calibrated_delta1": 0.9888246143527833,
+        "absrel_delta_mean": 0.05445159979721628,
+        "absrel_delta_median": 0.05445159979721628,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0
+      },
+      {
+        "scene": "bedroom_0078",
+        "images": 1,
+        "matlab_ids": "1059",
+        "baseline_absrel": 0.02902426801380382,
+        "baseline_rmse": 0.14899203211230616,
+        "baseline_delta1": 0.991469651240778,
+        "calibrated_absrel": 0.08163179792111137,
+        "calibrated_rmse": 0.31192860898609953,
+        "calibrated_delta1": 0.9883593226022803,
+        "absrel_delta_mean": 0.05260752990730755,
+        "absrel_delta_median": 0.05260752990730755,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0
+      },
+      {
+        "scene": "office_kitchen_0003",
+        "images": 1,
+        "matlab_ids": "415",
+        "baseline_absrel": 0.08720081851508663,
+        "baseline_rmse": 0.2603517083126272,
+        "baseline_delta1": 0.9866029510395707,
+        "calibrated_absrel": 0.13915344638926863,
+        "calibrated_rmse": 0.39467244298017506,
+        "calibrated_delta1": 0.9809481891348089,
+        "absrel_delta_mean": 0.051952627874182006,
+        "absrel_delta_median": 0.051952627874182006,
+        "wins": 0,
+        "losses": 1,
+        "ties": 0
+      }
+    ]
+  },
+  "wall_seconds": 274.9218985000043
+}

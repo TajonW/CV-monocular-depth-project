@@ -1,0 +1,172 @@
+{
+  "status": "completed",
+  "official_test_images": 654,
+  "raw_baseline_hashes_verified": true,
+  "baseline_matches_every_part2_metric_row": true,
+  "local_band_exteriors_exact": true,
+  "frozen_config_sha256": "8e66ed0a9454c7a1a66e02de19d4b7567a58f5e782f867294064c3d93de740bb",
+  "methods": {
+    "baseline": {
+      "images": 654,
+      "boundary_images": 654,
+      "nonboundary_images": 654,
+      "absrel": 0.11454563736611406,
+      "rmse": 0.39888762120573146,
+      "delta1": 0.8922168587467723,
+      "boundary_absrel": 0.17017059401027138,
+      "nonboundary_absrel": 0.11007786817422982,
+      "postprocess_ms": 0.0,
+      "changed_fraction": 0.0,
+      "candidate_fraction": 0.13757570268707045
+    },
+    "local_smoothing": {
+      "images": 654,
+      "boundary_images": 654,
+      "nonboundary_images": 654,
+      "absrel": 0.11464400147529702,
+      "rmse": 0.3967020157945651,
+      "delta1": 0.8918111241352292,
+      "boundary_absrel": 0.17107752963721018,
+      "nonboundary_absrel": 0.11011821697804558,
+      "postprocess_ms": 14.238047247604982,
+      "changed_fraction": 0.13757527325010205,
+      "candidate_fraction": 0.13757570268707045
+    },
+    "global_rgb": {
+      "images": 654,
+      "boundary_images": 654,
+      "nonboundary_images": 654,
+      "absrel": 0.11447482088853857,
+      "rmse": 0.3970093384796517,
+      "delta1": 0.8922882093785958,
+      "boundary_absrel": 0.1688331123544133,
+      "nonboundary_absrel": 0.11010747166206966,
+      "postprocess_ms": 10.396449541471384,
+      "changed_fraction": 0.9999178621679107,
+      "candidate_fraction": 0.13757570268707045
+    },
+    "local_rgb": {
+      "images": 654,
+      "boundary_images": 654,
+      "nonboundary_images": 654,
+      "absrel": 0.11445827303612581,
+      "rmse": 0.397037649441585,
+      "delta1": 0.8923124757720634,
+      "boundary_absrel": 0.16887591984188502,
+      "nonboundary_absrel": 0.11008597895798036,
+      "postprocess_ms": 15.919677064227084,
+      "changed_fraction": 0.13757354909272146,
+      "candidate_fraction": 0.13757570268707045
+    }
+  },
+  "paired": {
+    "local_smoothing": {
+      "absrel": {
+        "delta": 9.836410918294248e-05,
+        "n": 654,
+        "improved": 242,
+        "unchanged": 0
+      },
+      "boundary_absrel": {
+        "delta": 0.0009069356269388269,
+        "n": 654,
+        "improved": 257,
+        "unchanged": 1
+      },
+      "nonboundary_absrel": {
+        "delta": 4.034880381577108e-05,
+        "n": 654,
+        "improved": 269,
+        "unchanged": 0
+      },
+      "rmse": {
+        "delta": -0.0021856054111663455,
+        "n": 654,
+        "improved": 513,
+        "unchanged": 0
+      },
+      "delta1": {
+        "delta": -0.0004057346115428582,
+        "n": 654,
+        "improved": 323,
+        "unchanged": 15
+      }
+    },
+    "global_rgb": {
+      "absrel": {
+        "delta": -7.081647757549306e-05,
+        "n": 654,
+        "improved": 359,
+        "unchanged": 0
+      },
+      "boundary_absrel": {
+        "delta": -0.0013374816558580642,
+        "n": 654,
+        "improved": 502,
+        "unchanged": 0
+      },
+      "nonboundary_absrel": {
+        "delta": 2.960348783985341e-05,
+        "n": 654,
+        "improved": 241,
+        "unchanged": 0
+      },
+      "rmse": {
+        "delta": -0.0018782827260797354,
+        "n": 654,
+        "improved": 609,
+        "unchanged": 0
+      },
+      "delta1": {
+        "delta": 7.135063182356009e-05,
+        "n": 654,
+        "improved": 400,
+        "unchanged": 14
+      }
+    },
+    "local_rgb": {
+      "absrel": {
+        "delta": -8.736432998826263e-05,
+        "n": 654,
+        "improved": 425,
+        "unchanged": 0
+      },
+      "boundary_absrel": {
+        "delta": -0.0012946741683863426,
+        "n": 654,
+        "improved": 501,
+        "unchanged": 1
+      },
+      "nonboundary_absrel": {
+        "delta": 8.11078375056343e-06,
+        "n": 654,
+        "improved": 299,
+        "unchanged": 0
+      },
+      "rmse": {
+        "delta": -0.0018499717641465257,
+        "n": 654,
+        "improved": 621,
+        "unchanged": 0
+      },
+      "delta1": {
+        "delta": 9.561702529139917e-05,
+        "n": 654,
+        "improved": 411,
+        "unchanged": 19
+      }
+    }
+  },
+  "versions": {
+    "python": "3.11.18",
+    "numpy": "2.4.6",
+    "opencv": "5.0.0"
+  },
+  "timing_scope": "Single-thread CPU preprocessing and refinement, excluding IO and scoring. Reused GPU predictions; no GPU allocation added.",
+  "baseline_gpu": {
+    "name": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "total_mib": 8187.5,
+    "peak_allocated_mib": 484.9580078125,
+    "peak_reserved_mib": 602.0
+  }
+}

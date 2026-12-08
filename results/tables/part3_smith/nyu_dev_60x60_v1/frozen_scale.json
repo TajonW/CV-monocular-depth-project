@@ -1,0 +1,7 @@
+{
+  "scale": 0.94,
+  "tune_images": 60,
+  "tune_baseline_absrel": 0.1129514570836192,
+  "tune_calibrated_absrel": 0.09711638293183276,
+  "at_grid_endpoint": false
+}

@@ -1,0 +1,11 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+output_dir: outputs/improvement/direction_c_lab_v1
+chroma_weights: [0.25, 0.5, 1.0]
+pilot_chroma_weight: 1.0
+max_absrel_increase_from_rgb: 0.001
+max_edge_lightness_difference: 5.0
+min_edge_chroma_difference: 10.0
+min_texture_chroma_difference: 10.0
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

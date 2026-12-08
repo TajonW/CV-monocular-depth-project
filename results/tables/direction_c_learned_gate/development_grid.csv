@@ -1,0 +1,5 @@
+method,max_leaf_nodes,boundary_absrel,selected
+learned_no_confidence,7,0.1659121486444377,False
+learned_no_confidence,15,0.16590876760298864,True
+learned_full,7,0.16591250197608762,False
+learned_full,15,0.1659089801041352,True

@@ -1,0 +1,10 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+confidence_cache: outputs/improvement/direction_c_uncertainty_cache_v1
+output_dir: outputs/improvement/direction_c_uncertainty_v1
+fractions: [0.25, 0.50, 0.75]
+ramp_fraction: 0.10
+max_absrel_increase_from_rgb: 0.001
+texture_gradient_percentile: 75
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

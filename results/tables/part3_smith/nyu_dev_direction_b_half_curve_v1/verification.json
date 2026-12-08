@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "scope": "Independent CSV aggregation and comparison to archived CV metrics",
+  "paired_cohorts": {
+    "cv240": {
+      "images": 240,
+      "scenes": 218
+    },
+    "exclude_initial_tuning_scenes": {
+      "images": 165,
+      "scenes": 162
+    }
+  }
+}

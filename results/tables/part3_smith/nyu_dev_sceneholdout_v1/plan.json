@@ -1,0 +1,58 @@
+{
+  "seed": 3203,
+  "rng": "NumPy default_rng / PCG64",
+  "max_images": 120,
+  "max_images_per_scene": 1,
+  "sampling": "Permute sorted eligible scene groups. Take at most 120. Draw one ID uniformly per group.",
+  "scene_grouping": "Join the specific HDF5 scenes label and raw capture family. RGB and depth capture folders must agree. Merge folder suffixes such as a/b.",
+  "previous_run": "nyu_dev_60x60_v1",
+  "previous_scenes_shared_by_label": [
+    "bedroom_0026",
+    "bedroom_0051",
+    "bedroom_0069",
+    "bedroom_0113",
+    "bedroom_0130",
+    "classroom_0004",
+    "dining_room_0007",
+    "kitchen_0028",
+    "kitchen_0031",
+    "kitchen_0041",
+    "kitchen_0043",
+    "living_room_0083",
+    "office_0004"
+  ],
+  "previous_unique_scene_labels": 99,
+  "previous_unique_scene_groups": 98,
+  "excluded_development_images": 383,
+  "official_development_images": 795,
+  "official_development_scene_labels": 249,
+  "official_development_scene_types": 27,
+  "official_development_scene_groups": 248,
+  "eligible_scenes": 150,
+  "eligible_images": 412,
+  "sampled_scenes": 120,
+  "sampled_images": 120,
+  "overlap_scene_groups": 0,
+  "overlap_scene_labels": 0,
+  "overlap_raw_capture_families": 0,
+  "baseline_scale": 1.0,
+  "frozen_scale": 0.94,
+  "prediction": "Legacy UniDepthV2 ViT-S CPU FP32, 4 threads, scale raw prediction before clip",
+  "metric_crop": [
+    45,
+    471,
+    41,
+    601
+  ],
+  "truth_valid": "finite, strictly between 0.001 and 10 metres",
+  "prediction_clip_m": [
+    0.001,
+    10.0
+  ],
+  "bootstrap": {
+    "seed": 3204,
+    "draws": 10000,
+    "unit": "paired scene",
+    "method": "percentile 95% interval of the mean scene AbsRel change"
+  }
+}

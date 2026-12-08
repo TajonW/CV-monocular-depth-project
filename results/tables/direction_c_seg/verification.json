@@ -1,0 +1,9 @@
+{
+  "full_test_rows": 2616,
+  "new_depth_maps_recomputed": {
+    "semantic": 654,
+    "instance": 654
+  },
+  "original_and_rgb_maps_verified_during_evaluation": true,
+  "parameter_freeze_matches": true
+}

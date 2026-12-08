@@ -1,0 +1,46 @@
+[
+  {
+    "matlab_index": 915,
+    "split": "development",
+    "profile_axis": "horizontal",
+    "profile_row_or_column": 249,
+    "profile_center": 298,
+    "recovered_reference_profile": true,
+    "new_flat_texture_jump": false,
+    "comparison_pixels": 50,
+    "figure": "nyu_0915_development.png"
+  },
+  {
+    "matlab_index": 830,
+    "split": "development",
+    "profile_axis": "horizontal",
+    "profile_row_or_column": 389,
+    "profile_center": 286,
+    "recovered_reference_profile": false,
+    "new_flat_texture_jump": false,
+    "comparison_pixels": 0,
+    "figure": "nyu_0830_development.png"
+  },
+  {
+    "matlab_index": 842,
+    "split": "test",
+    "profile_axis": "horizontal",
+    "profile_row_or_column": 269,
+    "profile_center": 194,
+    "recovered_reference_profile": true,
+    "new_flat_texture_jump": false,
+    "comparison_pixels": 6,
+    "figure": "nyu_0842_best_test_gain.png"
+  },
+  {
+    "matlab_index": 713,
+    "split": "test",
+    "profile_axis": "vertical",
+    "profile_row_or_column": 42,
+    "profile_center": 315,
+    "recovered_reference_profile": false,
+    "new_flat_texture_jump": true,
+    "comparison_pixels": 61,
+    "figure": "nyu_0713_test_texture_failure.png"
+  }
+]

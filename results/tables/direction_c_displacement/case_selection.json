@@ -1,0 +1,134 @@
+[
+  {
+    "matlab_index": 125,
+    "split": "Official test",
+    "figure": "nyu_0125_displacement.png",
+    "roi_y0_y1_x0_x1": [
+      271,
+      411,
+      460,
+      640
+    ],
+    "profile_selection_roi_y0_y1_x0_x1": [
+      271,
+      411,
+      460,
+      640
+    ],
+    "full_boundary_absrel": {
+      "baseline": 0.21937517144471183,
+      "local_rgb": 0.19395548343138683,
+      "same_region_rgb": 0.21002030906545496,
+      "displacement": 0.203659219878074
+    },
+    "profile": {
+      "y": 340.0,
+      "x": 577.0,
+      "nx": -0.9952226281166077,
+      "ny": 0.09763162583112717,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": 0.35750412940979004,
+        "baseline": -1.1737806797027588,
+        "local_rgb": -0.8030050992965698,
+        "same_region_rgb": -0.9761566519737244,
+        "displacement": -0.44432711601257324
+      },
+      "width_px": {
+        "truth": 4.812104225158691,
+        "baseline": 2.0260908603668213,
+        "local_rgb": 2.8648486137390137,
+        "same_region_rgb": 2.3378748893737793,
+        "displacement": 1.6999160051345825
+      }
+    }
+  },
+  {
+    "matlab_index": 88,
+    "split": "Official test",
+    "figure": "nyu_0088_displacement.png",
+    "roi_y0_y1_x0_x1": [
+      147,
+      287,
+      171,
+      365
+    ],
+    "profile_selection_roi_y0_y1_x0_x1": [
+      147,
+      287,
+      185,
+      365
+    ],
+    "full_boundary_absrel": {
+      "baseline": 0.7741946062303345,
+      "local_rgb": 0.7913670118917397,
+      "same_region_rgb": 0.7774598186152764,
+      "displacement": 0.780508560263262
+    },
+    "profile": {
+      "y": 213.0,
+      "x": 185.0,
+      "nx": 0.016648272052407265,
+      "ny": -0.9998614192008972,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": -0.5694558620452881,
+        "baseline": -1.8231743574142456,
+        "local_rgb": -1.7713665962219238,
+        "same_region_rgb": -1.8673131465911865,
+        "displacement": -2.554381847381592
+      },
+      "width_px": {
+        "truth": 0.6870996952056885,
+        "baseline": 1.5744168758392334,
+        "local_rgb": 3.4626920223236084,
+        "same_region_rgb": 1.9680492877960205,
+        "displacement": 1.2300825119018555
+      }
+    }
+  },
+  {
+    "matlab_index": 915,
+    "split": "Development illustration",
+    "figure": "nyu_0915_displacement.png",
+    "roi_y0_y1_x0_x1": [
+      186,
+      422,
+      150,
+      440
+    ],
+    "profile_selection_roi_y0_y1_x0_x1": [
+      186,
+      422,
+      150,
+      440
+    ],
+    "full_boundary_absrel": {
+      "baseline": 0.11030775231275353,
+      "local_rgb": 0.10937048292344906,
+      "same_region_rgb": 0.10992208254725162,
+      "displacement": 0.10928031824016037
+    },
+    "profile": {
+      "y": 290.0,
+      "x": 272.0,
+      "nx": 0.3095070719718933,
+      "ny": -0.9508971571922302,
+      "shift_support": true,
+      "midpoint_px": {
+        "truth": 0.6473226547241211,
+        "baseline": 1.375335454940796,
+        "local_rgb": 1.089650273323059,
+        "same_region_rgb": 1.2312698364257812,
+        "displacement": 0.8977724313735962
+      },
+      "width_px": {
+        "truth": 4.564096450805664,
+        "baseline": 4.534451961517334,
+        "local_rgb": 5.250610828399658,
+        "same_region_rgb": 5.066235542297363,
+        "displacement": 4.56508731842041
+      }
+    }
+  }
+]

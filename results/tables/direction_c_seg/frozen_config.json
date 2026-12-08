@@ -1,0 +1,155 @@
+{
+  "identity": {
+    "configs/direction_c_seg.yaml": "c786cfd1a3f907cf9b7b76db845e2f8e669de129eda8da7ec9516df7fe156509",
+    "configs/metric.yaml": "e40afd6c56934241221659f82dd50f9fce0c8b1c427ff44354b49497f8dd6950",
+    "src/improvement/run_direction_c_seg.py": "93071e123f2f9989662b2f1df7b3aa1a596279a72e236ae8d85b8c8c9b746af5",
+    "src/improvement/seg_refinement.py": "bc2d853fc567dbd71755c933eae23047512a6e6fc539d4ca60a21752894db931",
+    "src/improvement/run_direction_c.py": "cf8ab330ca77d243745149b8e36c0a81e56c9140d9bd38d67b26e9cbd7b65560",
+    "src/improvement/edge_refinement.py": "2bcb4936effdb9282bc71e781ab55edf4ea7d75afa8de012d5393d0e3132b390",
+    "src/metric/metrics.py": "c93d407df0e1ab717fd0324af3a58b5c1d35b009b1c1fef7195a625ad49de1cf",
+    "data/nyu/splits.mat": "6e081404491a8bfba2f066beaa9713ef6046f9007aa5f799f2a350506a580cee",
+    "outputs/improvement/oneformer_ade20k/model.json": "7e74450461a6eb5e60ca98adf6700e5903ea97b9e8f6bc03b1999968a366cc02",
+    "outputs/improvement/direction_c_nyu_v1/frozen_config.json": "8e66ed0a9454c7a1a66e02de19d4b7567a58f5e782f867294064c3d93de740bb",
+    "outputs/improvement/direction_c_nyu_v1/development_split.json": "04c20f92487f3ff9a5c21bbd8c3958be4fe023715a7be8acaf98a87246bb5bc2"
+  },
+  "selection": {
+    "semantic": {
+      "method": "semantic",
+      "radius": 5,
+      "alpha": 0.25,
+      "absrel": 0.12004748496193116,
+      "boundary_absrel": 0.173120759560725,
+      "delta_absrel": -4.6423496730396696e-05,
+      "within_budget": true
+    },
+    "instance": {
+      "method": "instance",
+      "radius": 5,
+      "alpha": 0.25,
+      "absrel": 0.12004483015277792,
+      "boundary_absrel": 0.17308595143035402,
+      "delta_absrel": -4.9078305883631934e-05,
+      "within_budget": true
+    }
+  },
+  "validation": {
+    "baseline": {
+      "method": "baseline",
+      "n": 195,
+      "absrel": 0.11126333393780977,
+      "rmse": 0.4025797932627869,
+      "delta1": 0.9089948881322121,
+      "boundary_absrel": 0.1677064311565294,
+      "nonboundary_absrel": 0.10666986913038742,
+      "same_class_instance_absrel": 0.15568391787677394,
+      "changed_fraction": 0.0,
+      "segment_valid_fraction": 0.9587492988782051,
+      "refine_ms": 0.0,
+      "segmentation_ms": 0.0,
+      "extra_ms": 0.0,
+      "same_class_images": 85,
+      "same_class_pixels": 56661,
+      "segmentation_peak_mib": 0
+    },
+    "local_rgb": {
+      "method": "local_rgb",
+      "n": 195,
+      "absrel": 0.11114146562847485,
+      "rmse": 0.40023980436394996,
+      "delta1": 0.9090849154757605,
+      "boundary_absrel": 0.16638966126595275,
+      "nonboundary_absrel": 0.1066425981781602,
+      "same_class_instance_absrel": 0.15491165071854032,
+      "changed_fraction": 0.1482371794871795,
+      "segment_valid_fraction": 0.9587492988782051,
+      "refine_ms": 15.082178461605695,
+      "segmentation_ms": 0.0,
+      "extra_ms": 15.082178461605695,
+      "same_class_images": 85,
+      "same_class_pixels": 56661,
+      "segmentation_peak_mib": 0
+    },
+    "semantic": {
+      "method": "semantic",
+      "n": 195,
+      "absrel": 0.11120579576161543,
+      "rmse": 0.4019209750517199,
+      "delta1": 0.9090200820306455,
+      "boundary_absrel": 0.16704334647388439,
+      "nonboundary_absrel": 0.10666071226902318,
+      "same_class_instance_absrel": 0.15690367328891539,
+      "changed_fraction": 0.05352770468967653,
+      "segment_valid_fraction": 0.9587492988782051,
+      "refine_ms": 14.184653845978364,
+      "segmentation_ms": 108.38268615356915,
+      "extra_ms": 122.56733999954751,
+      "same_class_images": 85,
+      "same_class_pixels": 56661,
+      "segmentation_peak_mib": 597.9853515625
+    },
+    "instance": {
+      "method": "instance",
+      "n": 195,
+      "absrel": 0.1112049201277329,
+      "rmse": 0.4019136683239683,
+      "delta1": 0.909017674422604,
+      "boundary_absrel": 0.16701756473180032,
+      "nonboundary_absrel": 0.10666023916742397,
+      "same_class_instance_absrel": 0.15623570062739459,
+      "changed_fraction": 0.05506569330512993,
+      "segment_valid_fraction": 0.9587492988782051,
+      "refine_ms": 14.204321538310092,
+      "segmentation_ms": 108.38268615356915,
+      "extra_ms": 122.58700769187924,
+      "same_class_images": 85,
+      "same_class_pixels": 56661,
+      "segmentation_peak_mib": 597.9853515625
+    }
+  },
+  "ablation": {
+    "semantic": {
+      "method": "semantic",
+      "n": 195,
+      "absrel": 0.11129292119641554,
+      "boundary_absrel": 0.16798665435957105,
+      "same_class_instance_absrel": 0.15935935020312644,
+      "same_class_images": 85,
+      "same_class_pixels": 56661
+    },
+    "instance": {
+      "method": "instance",
+      "n": 195,
+      "absrel": 0.1112949751850376,
+      "boundary_absrel": 0.16798723221314737,
+      "same_class_instance_absrel": 0.16048829410050908,
+      "same_class_images": 85,
+      "same_class_pixels": 56661
+    }
+  },
+  "settings": {
+    "rgb_run": "outputs/improvement/direction_c_nyu_v1",
+    "depth_dev_cache": "outputs/improvement/direction_c_dev795_v1",
+    "segmentation_cache": "outputs/improvement/oneformer_ade20k",
+    "checkpoint": "checkpoints/oneformer_ade20k_swin_tiny",
+    "model_revision": "05f2812b1eccf9909b3897777450f8d68148cafc",
+    "score_threshold": 0.5,
+    "mask_threshold": 0.5,
+    "overlap_threshold": 0.8,
+    "contour_band_px": 3,
+    "interior_distance_px": 2,
+    "min_samples": 8,
+    "radii": [
+      5,
+      9
+    ],
+    "alphas": [
+      0.25,
+      0.5
+    ],
+    "ablation": {
+      "radius": 5,
+      "alpha": 0.5
+    },
+    "output_dir": "outputs/improvement/direction_c_seg_v1"
+  }
+}

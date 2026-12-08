@@ -1,0 +1,18 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+confidence_cache: outputs/improvement/direction_c_uncertainty_cache_v1
+output_dir: outputs/improvement/direction_c_learned_gate_v1
+seed: 3201
+inner_validation_images: 120
+samples_per_image: 1000
+max_leaf_nodes: [7, 15]
+max_iter: 60
+learning_rate: 0.1
+min_samples_leaf: 200
+l2_regularization: 1.0
+threads: 4
+update_fraction: 0.50
+ramp_fraction: 0.10
+texture_gradient_percentile: 75
+flat_truth_relative_range: 0.02
+depth_jump_ratio: 1.10

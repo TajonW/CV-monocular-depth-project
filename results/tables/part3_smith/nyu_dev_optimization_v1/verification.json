@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "split_official_development_count": 795,
+  "cv_images": 240,
+  "final_images": 30,
+  "csv_scene_paired_intervals_and_gates": true,
+  "selected": null,
+  "recommended": "fixed094",
+  "independent_raw_metrics": {
+    "stage_image_method_rows": 1260,
+    "distinct_maps": 270,
+    "max_metric_discrepancy": 0.0
+  },
+  "seconds": 12.314698499998485
+}

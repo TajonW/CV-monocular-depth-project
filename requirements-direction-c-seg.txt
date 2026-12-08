@@ -1,0 +1,6 @@
+# Install with --no-deps into tmp/oneformer_deps using the existing metric/CUDA environment.
+transformers==4.57.3
+huggingface-hub==0.36.0
+tokenizers==0.22.1
+regex==2025.11.3
+hf-xet==1.2.0

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+  "frozen_configuration_matches": true,
+  "prior_rgb_and_median_predictions_exact": true,
+  "prior_baseline_rgb_median_metric_rows_matched": true,
+  "unchanged_outside_shared_support": true,
+  "shared_truth_masks_and_geometry_reference": true
+}

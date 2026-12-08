@@ -1,0 +1,11 @@
+{
+  "cv_images": 240,
+  "cv_scenes": 218,
+  "tune_scene_exclusion_images": 75,
+  "tune_scene_exclusion_scenes": 56,
+  "cv_prediction_hashes_verified": 240,
+  "final_scored": 0,
+  "newly_inferred": 0,
+  "curve_run": true,
+  "seconds": 96.00790250000136
+}

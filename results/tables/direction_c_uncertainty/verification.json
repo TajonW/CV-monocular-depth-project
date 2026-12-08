@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "test_images": 654,
+  "test_confidence_manifest_sha256": "872cd9cbf341a6099b2aebf4bc71c45852d71acf0788d808e018099bf44ca82c",
+  "frozen_configuration_matches": true,
+  "original_and_rgb_rows_match_prior_run": true,
+  "pre_and_post_gate_masks_verified": true,
+  "shared_truth_masks": true,
+  "max_per_image_absolute_budget_error": 0.00023090839385986328
+}

@@ -1,0 +1,17 @@
+{
+  "raw": {
+    "absrel": 0.0,
+    "rmse": 0.0,
+    "delta1": 0.0
+  },
+  "fixed094": {
+    "absrel": 0.0,
+    "rmse": 0.0,
+    "delta1": 0.0
+  },
+  "affine": {
+    "absrel": 0.0,
+    "rmse": 0.0,
+    "delta1": 0.0
+  }
+}

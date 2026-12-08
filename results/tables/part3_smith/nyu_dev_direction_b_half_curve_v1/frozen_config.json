@@ -1,0 +1,15 @@
+{
+  "scope": "Post-hoc CPU development exploration only",
+  "candidate": "0.5 * frozen out-of-fold curve + 0.5 * (0.94 * raw)",
+  "curve_weight": 0.5,
+  "tune": false,
+  "reuses_folds": true,
+  "prior_sha256": {
+    "split.csv": "9e669fa479c0b13f23e66d7b7fbc120566df3ac6cf480224264655121f6a84cc",
+    "prediction_manifest.csv": "602e535c2af4eb62748149caf8580063ea7dbbf47506755a530907e3b86bbeaf",
+    "fold_models.json": "27a501fcecccc2c99cb44de1f191a579713a102e50a9ebf767bb09a34543a2ed",
+    "per_image.csv": "af97caa0c8ae6362876e12457085b4741f0e4497918d06b704d89daf32183881"
+  },
+  "comparison": "Raw, fixed 0.94, original curve, half curve; loss p95 among regressed images vs raw",
+  "code_sha256": "f47af0c2bb3339c380ae036ab88a92c55b4ca7e9e4d83c31f5d90bef2576d27b"
+}

@@ -1,0 +1,13 @@
+{
+  "images": 15,
+  "valid_pixels": 3578400,
+  "means": {
+    "absrel": 0.1189925286903407,
+    "rmse": 0.4153347647476123,
+    "delta1": 0.8934445562262464
+  },
+  "max_metric_difference_scale_1": 0.0,
+  "max_metric_difference_vs_legacy_evaluator": 0.0,
+  "max_metric_difference_legacy_evaluator_vs_saved_csv": 0.0,
+  "seconds": 0.8350263000029372
+}

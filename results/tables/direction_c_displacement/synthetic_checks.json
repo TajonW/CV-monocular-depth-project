@@ -1,0 +1,57 @@
+{
+  "status": "passed",
+  "translated_steps": [
+    {
+      "target_shift_px": 2,
+      "strength": 0.25,
+      "measured_shift_px": 0.46744661033153534,
+      "width_change_px": 0.18042373657226562
+    },
+    {
+      "target_shift_px": 2,
+      "strength": 0.5,
+      "measured_shift_px": 0.9999999850988388,
+      "width_change_px": 0.0
+    },
+    {
+      "target_shift_px": 2,
+      "strength": 0.75,
+      "measured_shift_px": 1.4674465507268906,
+      "width_change_px": 0.18042373657226562
+    },
+    {
+      "target_shift_px": 2,
+      "strength": 1.0,
+      "measured_shift_px": 1.9999999850988388,
+      "width_change_px": 0.0
+    },
+    {
+      "target_shift_px": -2,
+      "strength": 0.25,
+      "measured_shift_px": -0.5325533896684647,
+      "width_change_px": 0.18042373657226562
+    },
+    {
+      "target_shift_px": -2,
+      "strength": 0.5,
+      "measured_shift_px": -1.0000000149011612,
+      "width_change_px": 0.0
+    },
+    {
+      "target_shift_px": -2,
+      "strength": 0.75,
+      "measured_shift_px": -1.5325534492731094,
+      "width_change_px": 0.18042373657226562
+    },
+    {
+      "target_shift_px": -2,
+      "strength": 1.0,
+      "measured_shift_px": -2.000000014901161,
+      "width_change_px": 0.0
+    }
+  ],
+  "constant_image_fallback": true,
+  "competing_edges_fallback": true,
+  "narrow_band_fallback": true,
+  "outside_band_exact": true
+}

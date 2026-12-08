@@ -1,0 +1,30 @@
+[
+  {
+    "matlab_index": 976,
+    "selection": "Largest matched-region slope improvement (at least 20 samples)",
+    "profile_y_x_normal": [
+      222.0,
+      311.0,
+      0.39716655015945435,
+      -0.9177465438842773
+    ],
+    "eligible_sloped_samples": 60,
+    "common_sloped_samples": 35,
+    "same_region_median_sloped_absrel": 0.1051754355430603,
+    "same_region_plane_sloped_absrel": 0.10118456929922104
+  },
+  {
+    "matlab_index": 934,
+    "selection": "Most slope samples excluded by plane constraints",
+    "profile_y_x_normal": [
+      308.0,
+      151.0,
+      -0.8297713994979858,
+      -0.5581033825874329
+    ],
+    "eligible_sloped_samples": 230,
+    "common_sloped_samples": 13,
+    "same_region_median_sloped_absrel": 0.06881778687238693,
+    "same_region_plane_sloped_absrel": 0.06875362247228622
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "rescored_maps": 654,
+  "frozen_settings_verified": true,
+  "saved_maps_match_timed_pipeline_exactly": true,
+  "full_depth_replay_matches_part2_exactly": true,
+  "local_rgb_replay_matches_saved_direction_c_exactly": true,
+  "test_reference_metric_rows_matched": true,
+  "unchanged_outside_blend_support": true,
+  "identical_support_for_scale_ablation": true,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa"
+}

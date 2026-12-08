@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "signed_gains": true,
+  "equal_mass_with_signed_nonuniform_changes": true,
+  "tied_ranks_share_weights": true,
+  "flat_and_empty_supported": true,
+  "active_only": true
+}

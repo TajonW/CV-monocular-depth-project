@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "official_test_images": 654,
+  "rescored_maps": 654,
+  "rgb_arrays_match_saved_reference": true,
+  "raw_prediction_hashes_verified": true,
+  "frozen_configuration_matches": true,
+  "test_reference_metric_rows_matched": true,
+  "dataset_sha256": "2d724b0c0ab358aa1ce5df855e5bd14a2279ab7202efe22f32a30d612dcb86aa",
+  "same_masks_for_every_method": true,
+  "exact_unchanged_outside_gates": true,
+  "maximum_absolute_strength_budget_error": 0.00024402141571044922
+}

@@ -1,0 +1,72 @@
+{
+  "source_commit": "c1cb101f0c473ca8726a197ffe02834ae282c9fe",
+  "protocol": "NYU official trainNdxs only. Five frozen outer capture-scene folds. Course crop [45:471,41:601]; filled GT finite and strictly (0.001,10); clip after all transforms. Equal image weighting. Report sensitivity excluding capture groups used to fit 0.94.",
+  "switch": {
+    "features": [
+      "log full raw median",
+      "(P90-P10)/median of full raw map"
+    ],
+    "label": "AbsRel(1)-AbsRel(0.94) > 0",
+    "classifier": "Train-only population SD and mean. L2 logistic regression lambda 0.1 on both slope coefficients, intercept unpenalized.",
+    "threshold_grid": [
+      0.3,
+      0.4,
+      0.5,
+      0.6,
+      0.7
+    ],
+    "threshold_rule": "Within each outer training set, score inner held-out folds using logistic models from remaining folds. Minimize decision AbsRel, tie by distance to 0.5 then lower threshold. Refit on all outer training images."
+  },
+  "bands_m": [
+    2,
+    4
+  ],
+  "curve_trigger": {
+    "min_images_each_band_per_fold": 12,
+    "min_scenes_each_band_per_fold": 12,
+    "min_pixels_each_band_per_fold": 20000,
+    "min_abs_near_far_bias_contrast": 0.015,
+    "min_consistent_folds": 4,
+    "rule": "Raw prediction-based far-minus-near signed bias must have same sign in all 5 folds, and absolute magnitude >=0.015 in at least 4. Each band in every fold must meet support limits. Scene-equal contrast must share the sign in every fold. This descriptive screen triggers a single predeclared exploratory curve."
+  },
+  "curve": {
+    "node_scales": [
+      0.88,
+      0.9,
+      0.92,
+      0.94,
+      0.96,
+      0.98,
+      1.0,
+      1.02,
+      1.04
+    ],
+    "grid": "[0.88,1.04] step 0.02 for both knots",
+    "mapping": "Linear between (0,0), (2,2*a), (4,4*b). Extend as b*x beyond 4. Both slopes and the middle slope 2*b-a are positive. Ratio bounded by knot scales.",
+    "training_objective": "Mean training image AbsRel plus 0.05*((a-.94)^2+(b-.94)^2). Ties prefer closest to the fixed scale then smaller a,b.",
+    "penalty": 0.05
+  },
+  "bootstrap": {
+    "seed": 3209,
+    "draws": 10000,
+    "unit": "capture scene",
+    "statistic": "equal-image paired mean"
+  },
+  "promotion": {
+    "min_absrel_gain": 0.00025,
+    "min_winning_outer_folds": 4,
+    "max_rmse_increase_m_vs094": 0.001,
+    "max_delta1_drop_fraction_vs094": 0.001,
+    "max_raw_regression_p95_increase": 0.002,
+    "rule": "Both 0.94 and 0.97 must be beaten by >=0.00025 on mean AbsRel, with >=4 wins by fold mean and scene interval upper <0. Relative to 0.94, require fewer images regressing from raw, p95 regression increase <=0.002, RMSE increase <=0.001m and delta1 drop <=0.001. Explore one passing candidate with lowest mean AbsRel, favor switch within 0.0002.",
+    "holdout": "If promoted, refit using all 240, freeze a single model, then score once on 30 earlier-report scenes."
+  },
+  "inputs": {
+    "split.csv": "bec5d0335d9fba31d75bc18e93301dd586b6814bc74a6380892a99e396ad2452",
+    "development_prediction_manifest.csv": "602e535c2af4eb62748149caf8580063ea7dbbf47506755a530907e3b86bbeaf",
+    "cv_per_image.csv": "fe269eddaf2840e36b43a0323f96007b93ed843bfa2fbc0f87eee36789545ff8",
+    "cv_training_inputs.csv": "deb9463730235558693580ce3476b76cffd3bc3cc55e2dd6b11177a706ecb1dc",
+    "cv_summary.json": "33031af3759e74faf5a9b62f60afeb038c41124a7a9ab086f3b810867183a6db",
+    "tune_ids.json": "2c3b12dd3c568403997b9a2c55ba8861321b8c58fcb3ab389a4d8bf7aa16424f"
+  }
+}

@@ -1,0 +1,17 @@
+metric_config: configs/metric.yaml
+baseline_run: outputs/metric/nyu_test654
+output_dir: outputs/improvement
+seed: 3201
+tune_count: 600
+pilot_count: 24
+prediction_stride: 4
+prediction_jump: 0.05
+prediction_expansion: 3
+gt_jump_ratio: 1.10
+gt_expansion: 3
+max_absrel_increase: 0.001
+pilot_filter: {radius: 8, epsilon: 0.001, alpha: 0.5}
+search:
+  radius: [4, 8, 12]
+  epsilon: [0.0001, 0.001]
+  alpha: [0.5, 1.0]

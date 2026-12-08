@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "checks": {
+    "frozen_input_artifacts": "passed",
+    "csv_test_id_pairing_and_valid_counts": {
+      "status": "passed",
+      "images": 654,
+      "valid_pixels": 156018240
+    },
+    "legacy_cpu_baseline_from_csv": {
+      "status": "passed",
+      "max_per_image_absolute_difference": {
+        "absrel": 0.0,
+        "rmse": 0.0,
+        "delta1": 0.0
+      }
+    },
+    "csv_summary_recomputed": {
+      "status": "passed",
+      "baseline": {
+        "absrel": 0.11460864325564823,
+        "rmse": 0.3989488139619454,
+        "delta1": 0.8921032438258502
+      },
+      "calibrated": {
+        "absrel": 0.10160134269696129,
+        "rmse": 0.3957128127049189,
+        "delta1": 0.8967154225044456
+      },
+      "absrel_delta": {
+        "mean": -0.013007300558686949,
+        "median": -0.019202674896359608,
+        "wins": 389,
+        "losses": 265,
+        "ties": 0
+      }
+    },
+    "csv_scenes_and_cluster_interval_recomputed": {
+      "status": "passed",
+      "scenes": 215,
+      "paired_scene_bootstrap_95": [
+        -0.017589359261142745,
+        -0.008435706436370106
+      ],
+      "scene_equal_absrel_delta": {
+        "mean": -0.014237931849881192,
+        "median": -0.018325661171081253,
+        "wins": 135,
+        "losses": 80,
+        "ties": 0
+      }
+    },
+    "case_selection_from_csv": "passed",
+    "actual_official_split_and_local_asset_hashes": "passed",
+    "raw_prediction_and_filled_gt_recomputed": {
+      "status": "passed",
+      "images_per_condition": 654,
+      "conditions": [
+        "baseline",
+        "calibrated"
+      ],
+      "tolerance": 1e-12,
+      "valid_pixels_per_condition": 156018240,
+      "gt_boundary_endpoints": [
+        0,
+        0
+      ],
+      "max_absolute_error_vs_formal_csv": {
+        "baseline": {
+          "absrel": 0.0,
+          "rmse": 6.8833827526759706e-15,
+          "delta1": 0.0
+        },
+        "calibrated": {
+          "absrel": 0.0,
+          "rmse": 2.220446049250313e-15,
+          "delta1": 0.0
+        }
+      },
+      "max_absolute_error_vs_old_cpu_csv": {
+        "absrel": 0.0,
+        "rmse": 6.8833827526759706e-15,
+        "delta1": 0.0
+      },
+      "all_raw_sha256_match_preflight": true,
+      "all_scene_metadata_matches_hdf5": true
+    }
+  },
+  "seconds": 26.357253800000763
+}

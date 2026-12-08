@@ -1,0 +1,90 @@
+{
+  "status": "passed",
+  "inputs": "Frozen pair inventory, score CSV, CPU archive, output tables",
+  "pixel_level_scoring": "Produced by run_smith_cuda_transfer; this verifier does not reread depth arrays/GT.",
+  "images": 120,
+  "scenes": 120,
+  "four_arm_identical_valid_counts": true,
+  "cpu_archived_max_difference": 0.0,
+  "arm_means": {
+    "cpu_raw": {
+      "absrel": 0.10921804214466746,
+      "rmse": 0.3581890526906091,
+      "delta1": 0.8977409247149564
+    },
+    "cpu_094": {
+      "absrel": 0.0938192217914886,
+      "rmse": 0.3431116356456634,
+      "delta1": 0.9253109979320366
+    },
+    "cuda_raw": {
+      "absrel": 0.10915117587599327,
+      "rmse": 0.3580705214616727,
+      "delta1": 0.8978030334786496
+    },
+    "cuda_094": {
+      "absrel": 0.09379308196850078,
+      "rmse": 0.3430676484521603,
+      "delta1": 0.9253575969707132
+    }
+  },
+  "changes": {
+    "cpu_change_absrel": {
+      "absrel_change": -0.01539882035317885,
+      "absrel_change_median": -0.026141045937094078,
+      "images": 120,
+      "scenes": 120,
+      "absrel_ci": [
+        -0.02321280504995003,
+        -0.007713228032159289
+      ],
+      "improve": 72,
+      "regress": 48,
+      "tie": 0,
+      "absrel_relative_percent": -14.09915436204392,
+      "absrel_regression_p95": 0.053806175335748226,
+      "rmse_change_m": -0.015077417044945666,
+      "delta1_change_pp": 2.757007321708026
+    },
+    "cuda_change_absrel": {
+      "absrel_change": -0.015358093907492482,
+      "absrel_change_median": -0.025987047404578675,
+      "images": 120,
+      "scenes": 120,
+      "absrel_ci": [
+        -0.023165397893157705,
+        -0.007674643253975447
+      ],
+      "improve": 72,
+      "regress": 48,
+      "tie": 0,
+      "absrel_relative_percent": -14.070479574989484,
+      "absrel_regression_p95": 0.05394910615582295,
+      "rmse_change_m": -0.015002873009512389,
+      "delta1_change_pp": 2.7554563492063493
+    },
+    "contrast_change_absrel": {
+      "absrel_change": 4.0726445686367426e-05,
+      "absrel_change_median": 1.2672916717023502e-05,
+      "images": 120,
+      "scenes": 120,
+      "absrel_ci": [
+        5.350138524134532e-06,
+        7.661976872897398e-05
+      ]
+    }
+  },
+  "bootstrap": {
+    "seed": 3211,
+    "draws": 10000,
+    "confidence": 0.95,
+    "unit": "paired capture scene",
+    "statistic": "image-equal mean of resampled scene clusters",
+    "rng": "NumPy PCG64; uniform scene draws; identical indices for all three changes"
+  },
+  "signs": {
+    "cpu_regress__cuda_regress": 48,
+    "cpu_improve__cuda_improve": 72
+  },
+  "verification_seconds": 0.5914639000111492
+}

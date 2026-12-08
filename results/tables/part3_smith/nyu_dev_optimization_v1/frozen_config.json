@@ -1,0 +1,313 @@
+{
+  "dev_only": true,
+  "assignment_seed": 3206,
+  "folds": 5,
+  "final_rule": "Take all capture groups absent from both historical scale experiments. Draw one ID uniformly per sorted group with PCG64. Reserve their other image IDs from CV.",
+  "cv_rule": "Use the 240 historical development IDs; all other eligible images are outside this pilot. Shuffle sorted capture groups with seed 3206, then add each entire group to the currently smallest fold by image count, breaking ties by fold number.",
+  "frozen_baseline_scale": 0.94,
+  "candidate_order": [
+    "single",
+    "affine",
+    "ridge"
+  ],
+  "single_grid": [
+    0.85,
+    0.855,
+    0.86,
+    0.865,
+    0.87,
+    0.875,
+    0.88,
+    0.885,
+    0.89,
+    0.895,
+    0.9,
+    0.905,
+    0.91,
+    0.915,
+    0.92,
+    0.925,
+    0.93,
+    0.935,
+    0.94,
+    0.945,
+    0.95,
+    0.955,
+    0.96,
+    0.965,
+    0.97,
+    0.975,
+    0.98,
+    0.985,
+    0.99,
+    0.995,
+    1.0,
+    1.005,
+    1.01,
+    1.015,
+    1.02,
+    1.025,
+    1.03,
+    1.035,
+    1.04,
+    1.045,
+    1.05,
+    1.055,
+    1.06,
+    1.065,
+    1.07,
+    1.075,
+    1.08,
+    1.085,
+    1.09,
+    1.095,
+    1.1
+  ],
+  "affine_grid": [
+    [
+      0.88,
+      -0.1
+    ],
+    [
+      0.88,
+      -0.05
+    ],
+    [
+      0.88,
+      0.0
+    ],
+    [
+      0.88,
+      0.05
+    ],
+    [
+      0.88,
+      0.1
+    ],
+    [
+      0.9,
+      -0.1
+    ],
+    [
+      0.9,
+      -0.05
+    ],
+    [
+      0.9,
+      0.0
+    ],
+    [
+      0.9,
+      0.05
+    ],
+    [
+      0.9,
+      0.1
+    ],
+    [
+      0.92,
+      -0.1
+    ],
+    [
+      0.92,
+      -0.05
+    ],
+    [
+      0.92,
+      0.0
+    ],
+    [
+      0.92,
+      0.05
+    ],
+    [
+      0.92,
+      0.1
+    ],
+    [
+      0.94,
+      -0.1
+    ],
+    [
+      0.94,
+      -0.05
+    ],
+    [
+      0.94,
+      0.0
+    ],
+    [
+      0.94,
+      0.05
+    ],
+    [
+      0.94,
+      0.1
+    ],
+    [
+      0.96,
+      -0.1
+    ],
+    [
+      0.96,
+      -0.05
+    ],
+    [
+      0.96,
+      0.0
+    ],
+    [
+      0.96,
+      0.05
+    ],
+    [
+      0.96,
+      0.1
+    ],
+    [
+      0.98,
+      -0.1
+    ],
+    [
+      0.98,
+      -0.05
+    ],
+    [
+      0.98,
+      0.0
+    ],
+    [
+      0.98,
+      0.05
+    ],
+    [
+      0.98,
+      0.1
+    ],
+    [
+      1.0,
+      -0.1
+    ],
+    [
+      1.0,
+      -0.05
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.0,
+      0.05
+    ],
+    [
+      1.0,
+      0.1
+    ],
+    [
+      1.02,
+      -0.1
+    ],
+    [
+      1.02,
+      -0.05
+    ],
+    [
+      1.02,
+      0.0
+    ],
+    [
+      1.02,
+      0.05
+    ],
+    [
+      1.02,
+      0.1
+    ],
+    [
+      1.04,
+      -0.1
+    ],
+    [
+      1.04,
+      -0.05
+    ],
+    [
+      1.04,
+      0.0
+    ],
+    [
+      1.04,
+      0.05
+    ],
+    [
+      1.04,
+      0.1
+    ]
+  ],
+  "fit_rule": "Single and affine minimize equal-image AbsRel on training folds, applying scale or affine before clipping. Ties prefer closest to (0.94,0) by |a-0.94|+|b|, then smaller a and b.",
+  "ridge": {
+    "features": [
+      "log full-map median",
+      "(P90-P10)/median of full raw map"
+    ],
+    "targets": "Per-training-image minimum-AbsRel scale on single grid",
+    "standardization": "Training feature mean and population SD, with unit fallback for near-constant features",
+    "penalty": 1.0,
+    "penalty_intercept": true,
+    "loss": "Mean squared centered-scale error plus penalty times squared coefficient norm. All coefficients, including intercept, shrink toward the fixed baseline.",
+    "scale_range": [
+      0.88,
+      1.04
+    ]
+  },
+  "protocol": {
+    "crop": [
+      45,
+      471,
+      41,
+      601
+    ],
+    "gt": "filled depths, finite, strictly (0.001,10) m",
+    "clip_after_transform_m": [
+      0.001,
+      10
+    ],
+    "metrics": "Per-image AbsRel, RMSE, delta1; equal image mean"
+  },
+  "selection": {
+    "min_absrel_gain_vs_fixed": 0.00025,
+    "min_winning_folds": 4,
+    "max_rmse_increase_m": 0.001,
+    "max_delta1_drop": 0.001,
+    "max_additional_absrel_worst_vs_fixed": 0.03,
+    "max_raw_loss_p95_increase": 0.002,
+    "fewer_regressions_vs_raw": true,
+    "cluster_interval_upper_below_zero": true,
+    "simplicity_tolerance": 0.0002,
+    "final_acceptance": "Apply the same gates without fold counts. Keep fixed 0.94 if there is no candidate or the sole candidate fails. Do not retune."
+  },
+  "bootstrap": {
+    "seed": 3207,
+    "draws": 10000,
+    "unit": "paired capture scene",
+    "statistic": "Equal-image mean candidate minus reference AbsRel using all paired images in resampled scenes"
+  },
+  "counts": {
+    "official_development": 795,
+    "cv_images": 240,
+    "cv_scenes": 218,
+    "cv_fold_images": [
+      48,
+      48,
+      48,
+      48,
+      48
+    ],
+    "final_images": 30,
+    "final_scenes": 30,
+    "final_scene_official_images": 78,
+    "exploratory_final": true
+  },
+  "source_commit": "bb4af49e9dff285e068d73272f65aef55434cec7"
+}

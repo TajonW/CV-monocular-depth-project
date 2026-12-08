@@ -1,0 +1,16 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+multiscale_reference: results/tables/direction_c_multiscale
+output_dir: outputs/improvement/direction_c_narrow_completion_v1
+depth_jump_ratio: 1.10
+min_width_px: 3
+max_width_px: 10
+match_tolerance_px: 2
+min_rgb_jump: 0.025
+max_background_ratio: 1.05
+max_width_change_px: 3
+flat_truth_relative_range: 0.02
+rgb_gradient_percentile: 75
+max_length_px: [6, 12]
+alpha: [0.75, 1.0]
+max_absrel_increase: 0.0001

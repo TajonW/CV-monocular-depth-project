@@ -1,0 +1,62 @@
+{
+  "125": {
+    "matlab_index": 125,
+    "split": "Official test",
+    "figure": "nyu_0125_multiscale_contours.png",
+    "roi_y0_y1_x0_x1": [
+      271,
+      411,
+      460,
+      640
+    ],
+    "cropped_single_gate_pixels": 1847,
+    "cropped_multiscale_gate_pixels": 1784,
+    "boundary_absrel": {
+      "baseline": 0.21937517144471183,
+      "local_rgb": 0.19395548343138683,
+      "single_scale": 0.20154965817685902,
+      "matched_strength": 0.20235331235380954,
+      "multiscale": 0.20218739031569738
+    }
+  },
+  "88": {
+    "matlab_index": 88,
+    "split": "Official test",
+    "figure": "nyu_0088_multiscale_contours.png",
+    "roi_y0_y1_x0_x1": [
+      147,
+      287,
+      185,
+      365
+    ],
+    "cropped_single_gate_pixels": 6559,
+    "cropped_multiscale_gate_pixels": 6304,
+    "boundary_absrel": {
+      "baseline": 0.7741946062303345,
+      "local_rgb": 0.7913670118917397,
+      "single_scale": 0.791643430047742,
+      "matched_strength": 0.7912679841891951,
+      "multiscale": 0.7916679566609177
+    }
+  },
+  "915": {
+    "matlab_index": 915,
+    "split": "Development illustration",
+    "figure": "nyu_0915_multiscale_contours.png",
+    "roi_y0_y1_x0_x1": [
+      186,
+      422,
+      150,
+      440
+    ],
+    "cropped_single_gate_pixels": 16836,
+    "cropped_multiscale_gate_pixels": 15832,
+    "boundary_absrel": {
+      "baseline": 0.11030775231275353,
+      "local_rgb": 0.10937048292344906,
+      "single_scale": 0.10942530792974492,
+      "matched_strength": 0.10942590840762081,
+      "multiscale": 0.10946194745928989
+    }
+  }
+}

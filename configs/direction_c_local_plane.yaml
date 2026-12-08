@@ -1,0 +1,9 @@
+rgb_run: outputs/improvement/direction_c_nyu_v1
+development_cache: outputs/improvement/direction_c_dev795_v1
+depth_sharpen_run: outputs/improvement/direction_c_depth_sharpen_v1
+output_dir: outputs/improvement/direction_c_local_plane_v1
+residual_thresholds: [0.01, 0.02, 0.03]
+pilot_threshold: 0.02
+max_absrel_increase_from_rgb: 0.001
+gt_plane_fit_residual: 0.01
+gt_plane_min_variation: 0.02

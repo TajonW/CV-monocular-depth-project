@@ -1,0 +1,18 @@
+{
+  "status": "passed",
+  "images": 654,
+  "prediction_shape": [
+    480,
+    640
+  ],
+  "prediction_dtype": "float32",
+  "every_prediction_finite_and_positive": true,
+  "every_prediction_matches_legacy_extrema": true,
+  "existing_prediction_hash_manifest_available": false,
+  "existing_prediction_hashes_checked": 0,
+  "observed_prediction_sha256_recorded": 654,
+  "frozen_config_sha256": "4842790d6201a1e567b50e851fc2e82a271a0f1cedd9d949876df53c4ccf0922",
+  "test_ids_sha256": "cae16d9262bb92b258a80b3b1ab18d5131926e083cd927e9fd0d00087dd649ab",
+  "prediction_manifest_sha256": "7635c828a976dac39e518811cd4d6faf7594de4934c4496323c8ee3035ea12b9",
+  "seconds": 12.171207999999751
+}

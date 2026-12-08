@@ -1,0 +1,28 @@
+{
+  "status": "passed",
+  "ridge_counts_single_two_three_scales": {
+    "object_edge": [
+      48,
+      48,
+      48
+    ],
+    "striped_texture": [
+      48,
+      48,
+      0
+    ],
+    "narrow_bar": [
+      192,
+      96,
+      96
+    ]
+  },
+  "texture_in_original_candidate_band": true,
+  "stable_gate_subset": true,
+  "outside_gate_exact": true,
+  "single_update_mass_m": 50.2674560546875,
+  "multiscale_update_mass_m": 7.6326446533203125,
+  "matched_update_mass_m": 7.632720947265625,
+  "matched_scale": 0.15184067888807673,
+  "narrow_detector_checks": true
+}

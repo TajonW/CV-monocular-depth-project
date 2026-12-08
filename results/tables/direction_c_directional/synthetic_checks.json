@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "noisy_steps": {
+    "vertical": {
+      "isotropic_cross_edge_mixing_m": 0.3425932228565216,
+      "directional_cross_edge_mixing_m": 0.2680588960647583,
+      "noisy_same_side_mae_m": 0.10184350609779358,
+      "isotropic_same_side_mae_m": 0.046295054256916046,
+      "directional_same_side_mae_m": 0.04517011344432831,
+      "equal_update_mass_m": 79.08510386943817,
+      "iso_equal_scale": 0.8947123249500042,
+      "directional_equal_scale": 1.0
+    },
+    "diagonal": {
+      "isotropic_cross_edge_mixing_m": 0.30985093116760254,
+      "directional_cross_edge_mixing_m": 0.2394154667854309,
+      "noisy_same_side_mae_m": 0.1020905151963234,
+      "isotropic_same_side_mae_m": 0.04942036792635918,
+      "directional_same_side_mae_m": 0.04468371346592903,
+      "equal_update_mass_m": 106.12501049041748,
+      "iso_equal_scale": 0.886754743503423,
+      "directional_equal_scale": 1.0
+    }
+  },
+  "orthogonal_corner_rejected": true,
+  "opposite_signed_parallel_normals_supported": true,
+  "narrow_bar_directional_mixing_lower": true,
+  "outside_common_area_exact": true
+}
